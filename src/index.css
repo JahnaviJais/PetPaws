@@ -1,1 +1,15 @@
 @import "tailwindcss";
+
+@theme {
+  --font-sans: "Nunito", ui-sans-serif, system-ui, sans-serif;
+
+  --color-forest: #293226;   /* dark green: text, buttons, top bar */
+  --color-cream: #fff6e3;    /* page background */
+  --color-ochre: #cc9033;    /* hero + testimonial surface */
+  --color-sand: #f6ddaf;     /* cards, alt sections */
+  --color-sage: #e6ebd9;     /* contact section */
+}
+
+body {
+  @apply bg-cream text-forest font-sans;
+}
