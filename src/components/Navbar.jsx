@@ -1,3 +1,4 @@
+// src/components/layout/Navbar.jsx
 import { useState } from "react";
 import { NavLink } from "react-router-dom";
 import { Menu, X } from "lucide-react";
@@ -24,10 +25,11 @@ export default function Navbar() {
   const [open, setOpen] = useState(false);
 
   return (
-    <header className="sticky top-0 z-50 px-4 pt-4 sm:px-8 xl:px-12 2xl:px-24 xl:pt-8">
-      <nav className="mx-auto max-w-[1728px] rounded-[2rem] bg-cream shadow-[0_16px_6px_rgba(0,0,0,0.03)] xl:rounded-full">
-        <div className="flex items-center justify-between gap-4 px-6 py-4 xl:gap-6 xl:px-8 xl:py-4">
-          {/* Logo: never shrinks or wraps */}
+    // h-0: the header takes no space, so it can never push or pull the page content
+    <header className="sticky top-0 z-50 h-0 xl:-top-4">
+      <nav className="absolute inset-x-0 top-4 mx-auto max-w-[1920px] px-6 sm:px-12 xl:top-8 xl:px-12 2xl:px-24">
+        <div className="flex h-16 items-center justify-between gap-4 rounded-full bg-cream px-6 shadow-[0_16px_6px_rgba(0,0,0,0.03)] xl:h-[4.5rem] xl:gap-6 xl:px-8">
+          {/* Logo */}
           <NavLink to="/" className="flex shrink-0 items-center gap-2">
             <img src={logo} alt="" className="h-6 w-auto shrink-0" />
             <span className="whitespace-nowrap text-xl font-bold 2xl:text-2xl">
@@ -35,7 +37,7 @@ export default function Navbar() {
             </span>
           </NavLink>
 
-          {/* Desktop links: take the remaining space, centered */}
+          {/* Desktop links */}
           <ul className="hidden min-w-0 flex-1 items-center justify-end gap-1 text-base xl:flex 2xl:gap-3 2xl:text-xl">
             {links.map(({ label, to }) => (
               <li key={to}>
@@ -57,9 +59,9 @@ export default function Navbar() {
           </button>
         </div>
 
-        {/* Mobile menu */}
+        {/* Mobile dropdown */}
         {open && (
-          <ul className="flex flex-col gap-2 border-t border-sand px-6 pb-6 pt-4 text-lg xl:hidden">
+          <ul className="mt-2 flex flex-col gap-2 rounded-[2rem] bg-cream p-4 text-lg shadow-lg xl:hidden">
             {links.map(({ label, to }) => (
               <li key={to}>
                 <NavLink
@@ -68,9 +70,7 @@ export default function Navbar() {
                   onClick={() => setOpen(false)}
                   className={({ isActive }) =>
                     `block rounded-full px-5 py-2 ${
-                      isActive
-                        ? "bg-forest font-bold text-cream"
-                        : "font-semibold"
+                      isActive ? "bg-forest font-bold text-cream" : "font-semibold"
                     }`
                   }
                 >
