@@ -2,7 +2,7 @@ import './App.css'
 import { Routes, Route } from "react-router-dom";
 import MainLayout from "./layouts/MainLayout";
 import Home from "./pages/Home";
-import Shop from "./pages/Shop";
+import OurProducts from "./pages/OurProducts";
 import About from "./pages/About";
 import Services from "./pages/Services";
 import PetGrooming from "./pages/PetGrooming";
@@ -15,7 +15,7 @@ function App() {
     <Routes>
       <Route element={<MainLayout />}>
         <Route path="/" element={<Home />} />
-        <Route path="/shop" element={<Shop />} />
+        <Route path="/products" element={<OurProducts />} />
         <Route path="/about" element={<About />} />
         <Route path="/services" element={<Services />} />
         <Route path="/grooming" element={<PetGrooming />} />

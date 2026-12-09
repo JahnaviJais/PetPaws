@@ -6,7 +6,7 @@ import logo from "../assets/logo.png";
 
 const links = [
   { label: "Home", to: "/" },
-  { label: "Shop", to: "/shop" },
+  { label: "Our Products", to: "/products" },
   { label: "About Us", to: "/about" },
   { label: "Services", to: "/services" },
   { label: "Pet Grooming", to: "/grooming" },

@@ -9,8 +9,8 @@ const columns = [
     links: [
       { label: "About Us", to: "/about" },
       { label: "Pet Care Blog", to: "/blog" },
-      { label: "Our services", to: "/services" },
-      { label: "Our story", to: "/about" },
+      { label: "Our Services", to: "/services" },
+      { label: "Our Story", to: "/about" },
     ],
   },
   {
@@ -18,7 +18,7 @@ const columns = [
     links: [
       { label: "Home", to: "/" },
       { label: "Contact Us", to: "/contact" },
-      { label: "Shop", to: "/shop" },
+      { label: "Our Products", to: "/products" },
       { label: "Pet Grooming", to: "/grooming" },
       { label: "Pet Boarding", to: "/boarding" },
     ],

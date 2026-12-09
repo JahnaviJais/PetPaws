@@ -6,7 +6,7 @@ export default function Hero() {
   return (
     <section className="overflow-x-clip px-2 pb-8 pt-2 sm:px-4 lg:pb-[3vw] xl:pt-4">
       <div className="mx-auto">
-        <div className="relative rounded-[2rem] bg-ochre pt-24 md:rounded-[52px] md:pt-28 lg:flex lg:aspect-[1856/830] lg:min-h-[34rem] lg:items-center lg:px-0 lg:pb-12 lg:pt-[7.5rem] xl:pt-[8.5rem]">
+        <div className="relative rounded-[2rem] bg-ochre pt-24 md:rounded-[52px] md:pt-28 lg:flex lg:min-h-[34rem] lg:items-center lg:px-0 lg:pb-12 lg:pt-[7.5rem] xl:aspect-[1856/830] xl:min-h-0 xl:pt-[8.5rem]">
           {/* Paw pattern, clipped to the card */}
           <div className="pointer-events-none absolute inset-0 overflow-hidden rounded-[inherit]">
             <img
