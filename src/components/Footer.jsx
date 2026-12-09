@@ -51,7 +51,7 @@ export default function Footer() {
         {/* Top: brand + link columns */}
         <div className="grid grid-cols-2 gap-x-6 gap-y-10 text-base lg:flex lg:justify-between lg:gap-8 lg:text-lg">
           {/* Brand */}
-          <div className="col-span-2 flex flex-col gap-5 lg:w-[349px]">
+          <div className="col-span-2 pb-5 flex flex-col gap-5 lg:w-[349px]">
             <Link to="/" className="flex items-center gap-2">
               <img src={logoLight} alt="" className="h-6 w-auto" />
               <span className="text-2xl font-bold">Pet Paws</span>

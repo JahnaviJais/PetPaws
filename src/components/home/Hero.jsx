@@ -12,12 +12,12 @@ export default function Hero() {
             <img
               src={pawPattern}
               alt=""
-              className="absolute left-0 top-[5%] w-[110%] max-w-none lg:left-10 lg:top-[15%] lg:w-[65%]"
+              className="absolute left-0 top-[25%] w-[110%] max-w-none lg:left-10 lg:top-[15%] lg:w-[65%]"
             />
           </div>
 
           {/* Text */}
-          <div className="relative z-20 flex flex-col items-start px-6 pb-10 sm:px-12 lg:w-[58%] lg:p-0 lg:pl-[3.4%]">
+          <div className="relative z-20 flex flex-col items-start px-6 pb-4 sm:px-12 lg:w-[58%] lg:p-0 lg:pl-[3.4%]">
             <span className="mb-4 rounded-full bg-cream px-5 py-2 text-base font-bold uppercase lg:mb-5 lg:px-4 lg:py-1.5 lg:text-base">
               Pet Paws
             </span>
@@ -42,7 +42,7 @@ export default function Hero() {
             src={heroPets}
             alt="A golden retriever, a tabby cat and a white mouse sitting together"
             fetchPriority="high"
-            className="pointer-events-none relative z-10 mx-auto -mb-6 mt-2 w-full max-w-[640px] lg:absolute lg:-bottom-[12%] lg:right-[1%] lg:mx-0 lg:mb-0 lg:mt-0 lg:w-[62%] lg:max-w-none"
+            className="pointer-events-none relative z-10 mx-auto -mb-6 -mt-4 w-full max-w-[640px] lg:absolute lg:-bottom-[12%] lg:right-[1%] lg:mx-0 lg:mb-0 lg:mt-0 lg:w-[62%] lg:max-w-none"
           />
         </div>
       </div>
