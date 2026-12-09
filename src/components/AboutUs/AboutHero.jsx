@@ -7,7 +7,7 @@ export default function AboutHero() {
     return (
         <section className="overflow-x-clip px-2 pb-8 pt-2 sm:px-4 lg:pb-[3vw] xl:pt-4">
             <div className="mx-auto">
-                <div className="relative rounded-[2rem] bg-ochre px-6 pt-24 max-md:flex max-md:h-[calc(100svh-2.5rem)] max-md:flex-col sm:px-10 md:rounded-[52px] md:px-12 md:pt-32 lg:flex lg:aspect-[1856/830] lg:min-h-[34rem] lg:items-center lg:px-0 lg:pb-12 lg:pt-[7.5rem] xl:pt-[8.5rem]">
+                <div className="relative rounded-[2rem] bg-ochre px-6 pt-24 max-md:flex max-md:h-[calc(100svh-2.5rem)] max-md:overflow-hidden max-md:flex-col sm:px-10 md:rounded-[52px] md:px-12 md:pt-32 lg:flex lg:min-h-[34rem] lg:items-center lg:px-0 lg:pb-12 lg:pt-[7.5rem] xl:aspect-[1856/830] xl:min-h-0 xl:pt-[8.5rem]">
 
                     {/* Paw Pattern */}
                     <div className="pointer-events-none absolute inset-0 overflow-hidden rounded-[inherit]">
@@ -19,7 +19,7 @@ export default function AboutHero() {
                     </div>
 
                     {/* Text Content */}
-                    <div className="relative z-20 flex flex-col items-start pb-4 md:pb-10 lg:w-[58%] lg:pb-0 lg:pl-[3.4%]">
+                    <div className="relative z-20 flex shrink-0 flex-col items-start pb-2 md:pb-10 lg:w-[58%] lg:pb-0 lg:pl-[3.4%]">
 
                         <span className="mb-3 rounded-full bg-cream px-3 py-1 text-xs font-bold uppercase md:mb-5 md:px-4 md:py-1.5 md:text-sm lg:mb-5 lg:text-base">
                         Get to know us
@@ -41,12 +41,17 @@ export default function AboutHero() {
                         Get in touch
                         </Button>
                     </div>
-
+                  
                     {/* Cat Image Section */}
-                    <div className="relative z-10 mx-auto mt-2 flex w-full justify-center max-md:min-h-0 max-md:w-auto max-md:flex-1 md:mt-6 md:max-w-[480px] lg:absolute lg:bottom-[-3%] lg:right-[3.5%] lg:mt-0 lg:h-[85%] lg:w-[36%] lg:max-w-none lg:items-end">
+                    <div className="relative z-10 mx-auto mt-2 flex w-full min-h-0 flex-1 justify-center
+                        md:mt-3 md:h-[280px] md:flex-none md:max-w-[380px]
+                        lg:absolute lg:bottom-[-3%] lg:right-[3.5%] lg:mt-0 lg:h-[85%] lg:w-[36%] lg:max-w-none lg:items-end">
 
                         {/* Cream Arch Background */}
-                        <div className="absolute bottom-[12%] left-1/2 h-[82%] -translate-x-1/2 rounded-t-full bg-cream max-md:aspect-[8/7] md:w-[92%] lg:bottom-[15%] lg:h-[75%] lg:w-[95%]" />
+                        <div className="absolute bottom-[5%] left-1/2 h-[90%] w-[88%] -translate-x-1/2 rounded-t-full bg-cream
+                            md:bottom-[6%] md:h-[90%] md:w-[82%]
+                            lg:bottom-[15%] lg:h-[75%] lg:w-[95%] lg:max-w-none"
+                        />
 
                         {/* Cat */}
                         <img
@@ -54,18 +59,24 @@ export default function AboutHero() {
                             alt="An adorable orange tabby cat"
                             fetchPriority="high"
                             className="
-                            relative z-10
-                            w-full
-                            object-contain
-                            object-bottom
-                            max-md:h-full
-                            max-md:w-auto
-                            lg:h-full
-                            lg:w-auto
-                            lg:max-w-none
-                            lg:origin-bottom
-                            lg:scale-[1.3]
-                            lg:-translate-x-[8%]"
+                                relative z-10
+                                h-full
+                                w-auto
+                                max-w-[95%]
+                                object-contain
+                                object-bottom
+                                origin-bottom
+                                scale-[1.2]
+                                translate-y-[4%]
+                                md:scale-[1.12]
+                                md:-translate-y-[1%]
+                                lg:h-full
+                                lg:w-auto
+                                lg:max-w-none
+                                lg:origin-bottom
+                                lg:scale-[1.3]
+                                lg:translate-y-0
+                                lg:-translate-x-[8%]"
                         />
                     </div>
                 </div>
