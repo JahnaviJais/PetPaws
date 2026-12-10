@@ -9,6 +9,13 @@
   --color-sand: #f6ddaf;     /* cards, alt sections */
   --color-sage: #e6ebd9;     /* contact section */
   --color-tan: #c9b98f;
+
+  --text-fluid-eyebrow: clamp(1rem, 1.04vw, 1.25rem);   /* 20px at 1920 */
+  --text-fluid-h2: clamp(1.875rem, 2.71vw, 3.25rem);        /* 48px */
+  --text-fluid-h1: clamp(2rem, 2.92vw, 3.5rem);         /* 56px */
+  --text-fluid-lead: clamp(1rem, 1.25vw, 1.5rem);       /* 24px */
+  --text-fluid-title: clamp(1.25rem, 1.67vw, 2rem);     /* 32px */
+  --text-fluid-desc: clamp(1rem, 1.3vw, 1.5625rem);     /* 25px */
 }
 
 body {

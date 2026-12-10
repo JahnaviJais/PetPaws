@@ -1,3 +1,4 @@
+import SectionIntro from "../ui/SectionIntro";
 const services = [
   {
     title: "Veterinary Care",
@@ -28,34 +29,27 @@ const services = [
 export default function Services() {
   return (
     <section className="bg-cream">
-      <div className="mx-auto max-w-[1920px] px-6 py-14 sm:px-10 lg:py-20 xl:px-24 xl:py-[92px]">
-        {/* Heading */}
-        <div className="flex max-w-[760px] flex-col gap-4">
-          <p className="text-xs font-bold uppercase tracking-wide">
-            What we offer
-          </p>
-          <h2 className="text-3xl font-bold sm:text-4xl xl:text-5xl">
-            Everything Your Pet Needs, All in One Place.
-          </h2>
-          <p className="text-base xl:text-lg">
-            From expert veterinary care to grooming and boarding, we provide
-            everything your furry companions need to stay healthy, happy, and
-            loved.
-          </p>
-        </div>
+      <div className="mx-auto max-w-[1920px] px-4 py-12 sm:px-8 md:py-16 lg:px-[min(5vw,96px)] lg:py-[min(5.2vw,100px)]">
+        <SectionIntro
+          eyebrow="What we offer"
+          title="Everything Your Pet Needs, All in One Place."
+          text="From expert veterinary care to grooming and boarding, we provide everything your furry companions need to stay healthy, happy, and loved."
+        />
 
         {/* Cards */}
-        <ul className="mt-10 grid gap-6 sm:grid-cols-2 lg:mt-14 lg:grid-cols-3 xl:gap-8">
+        <ul className="mt-8 grid gap-4 sm:grid-cols-2 sm:gap-6 lg:mt-[min(3.1vw,60px)] lg:grid-cols-3 lg:gap-x-[min(1.67vw,32px)] lg:gap-y-[min(3.1vw,60px)]">
           {services.map(({ title, text }, i) => (
             <li
               key={title}
-              className="flex flex-col gap-4 rounded-3xl bg-sand p-6 xl:p-8"
+              className="flex flex-col gap-3 rounded-3xl bg-sand p-5 sm:p-6 lg:gap-[min(1.25vw,24px)] lg:p-[min(1.67vw,32px)]"
             >
-              <span className="text-xs font-bold">
+              <span className="text-base font-bold leading-[1.4] lg:text-fluid-eyebrow">
                 {String(i + 1).padStart(2, "0")}
               </span>
-              <h3 className="text-xl font-bold xl:text-2xl">{title}</h3>
-              <p className="text-base">{text}</p>
+              <h3 className="text-xl font-bold leading-[1.4] lg:text-fluid-title">
+                {title}
+              </h3>
+              <p className="text-base leading-[1.4] lg:text-fluid-lead">{text}</p>
             </li>
           ))}
         </ul>
