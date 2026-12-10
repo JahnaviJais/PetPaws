@@ -2,7 +2,7 @@ import { Link } from "react-router-dom";
 
 export default function ArticleCard({ number, category, title, text, image, to = "/blog" }) {
   return (
-    <article className="flex flex-col gap-5 rounded-[2rem] bg-cream p-4 xl:min-h-[703px] min-[1700px]:gap-6">
+    <article className="flex flex-col gap-5 rounded-[2rem] bg-cream p-4 min-[1700px]:gap-6">
       <img
         src={image}
         alt={title}
