@@ -3,6 +3,7 @@ import Services from "../components/home/Services";
 import WhyChooseUs from "../components/home/WhyChooseUs";
 import PetCareTips from "../components/home/PetCareTips";
 import ContactInfo from "../components/home/ContactInfo";
+import PopularProducts from "../components/home/PopularProducts";
 
 export default function Home() {
   return (
@@ -10,6 +11,7 @@ export default function Home() {
       <Hero />
       <Services/>
       <WhyChooseUs />
+      <PopularProducts/>
       <PetCareTips />
       <ContactInfo />
     </>
