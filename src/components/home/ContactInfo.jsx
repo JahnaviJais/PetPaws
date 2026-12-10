@@ -1,20 +1,27 @@
+import { MapPin, Phone, Mail, Clock } from "lucide-react";
+import SectionIntro from "../ui/SectionIntro";
+
 const info = [
   {
     title: "Visit Our Clinic",
+    icon: MapPin,
     lines: ["123 Pawprint Lane", "Brookfield, NY 10001"],
   },
   {
     title: "Call Us",
+    icon: Phone,
     lines: ["+1 (212) 555-0148"],
     href: "tel:+12125550148",
   },
   {
     title: "Email Us",
+    icon: Mail,
     lines: ["hello@petpaws.example"],
     href: "mailto:hello@petpaws.example",
   },
   {
     title: "Working Hours",
+    icon: Clock,
     lines: ["Mon–Sat: 9 AM–7 PM", "Sun: Closed"],
   },
 ];
@@ -39,27 +46,34 @@ export default function ContactInfo() {
       </div>
 
       <div className="relative z-10 mx-auto max-w-[1728px]">
-        {/* Intro */}
-        <div className="flex max-w-[1450px] flex-col gap-4 md:gap-6">
-          <p className="text-base font-bold uppercase leading-[1.4] md:text-xl">
-            We&rsquo;re here for you
-          </p>
-          <h2 className="text-3xl font-extrabold leading-[1.12] md:text-5xl xl:text-[52px]">
-            Let&rsquo;s Make Every Paw Feel Loved!
-          </h2>
-        </div>
+        <SectionIntro
+          className="max-w-[1450px]"
+          eyebrow="We’re here for you"
+          title="Let’s Make Every Paw Feel Loved!"
+        />
 
         {/* Info cards */}
+        {/* Info cards */}
         <div className="mt-8 grid gap-4 sm:grid-cols-2 sm:gap-6 md:mt-10 xl:grid-cols-4 xl:gap-8">
-          {info.map(({ title, lines, href }) => (
+          {info.map(({ title, lines, href, icon: Icon }) => (
             <div
               key={title}
-              className="flex flex-col gap-4 rounded-[2rem] bg-cream p-6 xl:min-h-[239px] xl:gap-5 xl:p-7"
+              className="flex flex-col items-center justify-center gap-3 rounded-3xl bg-cream px-6 py-8 text-center shadow-sm transition hover:-translate-y-1 hover:shadow-md xl:min-h-[200px]"
             >
-              <h3 className="text-xl font-bold leading-[1.4] md:text-2xl xl:text-[28px]">
+              {/* Icon badge */}
+              <span className="flex size-12 items-center justify-center rounded-full bg-[#e9c98e]/60 text-[#8a5a12]">
+                <Icon
+                  className="size-6"
+                  strokeWidth={1.75}
+                  aria-hidden="true"
+                />
+              </span>
+
+              <h3 className="text-xl font-bold leading-[1.4] md:text-2xl xl:text-xl">
                 {title}
               </h3>
-              <div className="break-words text-lg leading-[1.4] md:text-xl xl:text-2xl">
+
+              <div className="break-words text-base leading-[1.6] opacity-80 md:text-lg xl:text-base">
                 {lines.map((line) =>
                   href ? (
                     <a
@@ -71,7 +85,7 @@ export default function ContactInfo() {
                     </a>
                   ) : (
                     <p key={line}>{line}</p>
-                  )
+                  ),
                 )}
               </div>
             </div>
