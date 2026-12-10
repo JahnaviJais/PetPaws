@@ -1,5 +1,5 @@
 import Button from "../ui/Button";
-import heroPets from "../../assets/hero-pets.png";
+import heroPets from "../../assets/home/hero-pets.png";
 import pawPattern from "../../assets/paw-pattern.png";
 
 export default function Hero() {
