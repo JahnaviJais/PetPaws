@@ -28,7 +28,7 @@ const info = [
 
 export default function ContactInfo() {
   return (
-    <section className="relative overflow-hidden bg-sage px-4 pb-16 pt-14 sm:px-8 xl:px-24 xl:pb-[66px] xl:pt-[100px]">
+    <section className="relative overflow-hidden bg-sage px-4 pb-16 pt-14 sm:px-8 lg:px-[min(5vw,96px)] lg:pb-[min(3.4vw,66px)] lg:pt-[min(5.2vw,100px)]">
       {/* Decorative circles (all concentric) */}
       <div aria-hidden="true" className="pointer-events-none absolute inset-0">
         {/* Right group */}
@@ -41,8 +41,8 @@ export default function ContactInfo() {
         <div className="absolute -bottom-[77px] -left-[77px] size-[250px] rounded-full bg-[#ebd09d] lg:bottom-auto lg:-left-[14.1vw] lg:top-[21.4vw] lg:size-[40.6vw]" />
 
         {/* Dots */}
-        <div className="absolute left-[66.9%] top-[100px] hidden size-6 rounded-full bg-ochre xl:block" />
-        <div className="absolute left-[69.5%] top-[143px] hidden size-3 rounded-full bg-[#8a9378] xl:block" />
+        <div className="absolute left-[66.9%] hidden size-[min(1.25vw,24px)] rounded-full bg-ochre xl:top-[min(5.2vw,100px)] xl:block" />
+        <div className="absolute left-[69.5%] hidden size-[min(0.63vw,12px)] rounded-full bg-[#8a9378] xl:top-[min(7.45vw,143px)] xl:block" />
       </div>
 
       <div className="relative z-10 mx-auto max-w-[1728px]">
@@ -53,13 +53,13 @@ export default function ContactInfo() {
         />
 
         {/* Info cards */}
-        {/* Info cards */}
-        <div className="mt-8 grid gap-4 sm:grid-cols-2 sm:gap-6 md:mt-10 xl:grid-cols-4 xl:gap-8">
+        <div className="mt-8 grid gap-4 sm:grid-cols-2 sm:gap-6 md:mt-10 lg:mt-[min(2.1vw,41px)] xl:grid-cols-4 xl:gap-[min(1.67vw,32px)]">
           {info.map(({ title, lines, href, icon: Icon }) => (
             <div
               key={title}
               className="flex flex-col items-center justify-center gap-3 rounded-3xl bg-cream px-6 py-8 text-center shadow-sm transition hover:-translate-y-1 hover:shadow-md xl:min-h-[200px]"
             >
+              {/* ...card content unchanged */}
               {/* Icon badge */}
               <span className="flex size-12 items-center justify-center rounded-full bg-[#e9c98e]/60 text-[#8a5a12]">
                 <Icon

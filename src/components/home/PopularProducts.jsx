@@ -23,7 +23,7 @@ const products = [
 
 export default function PopularProducts() {
   return (
-    <section className="bg-sand px-4 pb-16 pt-12 sm:px-8 lg:px-24 lg:pt-[71px]">
+    <section className="bg-sand px-4 pb-16 pt-12 sm:px-8 lg:px-[min(5vw,96px)] lg:pb-[min(7.3vw,140px)] lg:pt-[min(3.7vw,71px)]">
       <div className="mx-auto max-w-[1728px]">
         <SectionIntro
           className="max-w-[1450px]"
@@ -33,7 +33,7 @@ export default function PopularProducts() {
         />
 
         {/* Cards */}
-        <div className="mt-10 grid gap-4 sm:grid-cols-2 sm:gap-6 lg:mt-16 lg:grid-cols-4 lg:gap-8 ">
+        <div className="mt-10 grid gap-4 sm:grid-cols-2 sm:gap-6 lg:mt-[min(4.7vw,90px)] lg:grid-cols-4 lg:gap-[min(1.67vw,32px)]">
           {products.map((product) => (
             <ProductCard key={product.name} {...product} />
           ))}

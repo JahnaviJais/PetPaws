@@ -35,7 +35,7 @@ const articles = [
 
 export default function PetCareTips() {
   return (
-    <section className="bg-cream px-4 py-12 sm:px-8 md:py-16 xl:px-24 xl:py-[100px]">
+    <section className="bg-cream px-4 py-12 sm:px-8 md:py-16 lg:px-[min(5vw,96px)] lg:py-[min(5.2vw,100px)]">
       <div className="mx-auto max-w-[1728px]">
         <SectionIntro
           eyebrow="Pawsome knowledge"
@@ -43,7 +43,7 @@ export default function PetCareTips() {
           text="From everyday grooming to nutrition and wellness, explore simple expert tips to give your furry friends the love and care they deserve."
         />
 
-        <div className="mt-10 grid gap-4 sm:grid-cols-2 sm:gap-6 xl:mt-[60px] xl:grid-cols-4 xl:gap-8">
+        <div className="mt-10 grid gap-4 sm:grid-cols-2 sm:gap-6 lg:mt-[min(3.1vw,60px)] xl:grid-cols-4 xl:gap-[min(1.67vw,32px)]">
           {articles.map((article, i) => (
             <ArticleCard
               key={article.title}

@@ -16,6 +16,8 @@
   --text-fluid-lead: clamp(1rem, 1.25vw, 1.5rem);       /* 24px */
   --text-fluid-title: clamp(1.25rem, 1.67vw, 2rem);     /* 32px */
   --text-fluid-desc: clamp(1rem, 1.3vw, 1.5625rem);     /* 25px */
+  --text-fluid-card: clamp(1.125rem, 1.25vw, 1.5rem);      /* 24px: card titles, buttons */
+--text-fluid-small: clamp(0.9375rem, 0.94vw, 1.125rem);  /* 18px: labels, small links */
 }
 
 body {
