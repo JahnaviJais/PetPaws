@@ -3,21 +3,32 @@
 @theme {
   --font-sans: "Nunito", ui-sans-serif, system-ui, sans-serif;
 
-  --color-forest: #293226;   /* dark green: text, buttons, top bar */
-  --color-cream: #fff6e3;    /* page background */
-  --color-ochre: #cc9033;    /* hero + testimonial surface */
-  --color-sand: #f6ddaf;     /* cards, alt sections */
-  --color-sage: #e6ebd9;     /* contact section */
+  /* Colors */
+  --color-forest: #293226;
+  --color-cream: #fff6e3;
+  --color-ochre: #cc9033;
+  --color-sand: #f6ddaf;
+  --color-sage: #e6ebd9;
   --color-tan: #c9b98f;
+  --color-bark: #74623d;
+  --color-line: #d5d2c8;
+  --color-moss: #6d735d;
+  --color-linen: #f9eedb;
 
-  --text-fluid-eyebrow: clamp(1rem, 1.04vw, 1.25rem);   /* 20px at 1920 */
-  --text-fluid-h2: clamp(1.875rem, 2.71vw, 3.25rem);        /* 48px */
-  --text-fluid-h1: clamp(2rem, 2.92vw, 3.5rem);         /* 56px */
-  --text-fluid-lead: clamp(1rem, 1.25vw, 1.5rem);       /* 24px */
-  --text-fluid-title: clamp(1.25rem, 1.67vw, 2rem);     /* 32px */
-  --text-fluid-desc: clamp(1rem, 1.3vw, 1.5625rem);     /* 25px */
-  --text-fluid-card: clamp(1.125rem, 1.25vw, 1.5rem);      /* 24px: card titles, buttons */
---text-fluid-small: clamp(0.9375rem, 0.94vw, 1.125rem);  /* 18px: labels, small links */
+  /* Fluid text: each equals the Figma size at 1920px and scales down with the screen */
+  --text-fluid-eyebrow: clamp(1rem, 1.04vw, 1.25rem);      /* 20px */
+  --text-fluid-small: clamp(0.9375rem, 0.94vw, 1.125rem);  /* 18px */
+  --text-fluid-body: clamp(1rem, 1.2vw, 1.4375rem);        /* 23px */
+  --text-fluid-lead: clamp(1rem, 1.25vw, 1.5rem);          /* 24px */
+  --text-fluid-card: clamp(1.125rem, 1.25vw, 1.5rem);      /* 24px */
+  --text-fluid-desc: clamp(1rem, 1.3vw, 1.5625rem);        /* 25px */
+  --text-fluid-hours: clamp(1.125rem, 1.4vw, 1.6875rem);   /* 27px */
+  --text-fluid-q: clamp(1.125rem, 1.46vw, 1.75rem);        /* 28px */
+  --text-fluid-title-sm: clamp(1.25rem, 1.56vw, 1.875rem); /* 30px */
+  --text-fluid-title: clamp(1.25rem, 1.67vw, 2rem);        /* 32px */
+  --text-fluid-h2-sm: clamp(1.75rem, 2.5vw, 3rem);         /* 48px */
+  --text-fluid-h2: clamp(1.875rem, 2.71vw, 3.25rem);       /* 52px */
+  --text-fluid-h1: clamp(2rem, 2.92vw, 3.5rem);            /* 56px */
 }
 
 body {

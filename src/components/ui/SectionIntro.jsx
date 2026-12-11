@@ -1,4 +1,10 @@
-export default function SectionIntro({ eyebrow, title, text, className = "" }) {
+export default function SectionIntro({
+  eyebrow,
+  title,
+  text,
+  className = "",
+  textClassName = "max-w-[1450px]",
+}) {
   return (
     <div className={`flex flex-col gap-4 lg:gap-[min(1.25vw,24px)] ${className}`}>
       <p className="text-base font-bold uppercase leading-[1.4] lg:text-fluid-eyebrow">
@@ -8,7 +14,9 @@ export default function SectionIntro({ eyebrow, title, text, className = "" }) {
         {title}
       </h2>
       {text && (
-        <p className="max-w-[1450px] text-base leading-[1.4] md:text-lg lg:text-fluid-lead">
+        <p
+          className={`${textClassName} text-base leading-[1.4] md:text-lg lg:text-fluid-lead`}
+        >
           {text}
         </p>
       )}
