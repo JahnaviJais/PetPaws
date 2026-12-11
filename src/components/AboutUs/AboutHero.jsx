@@ -5,7 +5,7 @@ import pawPattern from "../../assets/paw-pattern.png";
 
 export default function AboutHero() {
     return (
-        <section className="overflow-x-clip px-2 pb-8 pt-2 sm:px-4 lg:pb-[3vw] xl:pt-4">
+        <section className="overflow-x-clip px-2 pb-5 pt-2 sm:px-4 lg:pb-[1.5vw] xl:pt-4">
             <div className="mx-auto">
                 <div className="relative rounded-[2rem] bg-ochre px-6 pt-24 max-md:flex max-md:h-[calc(100svh-2.5rem)] max-md:overflow-hidden max-md:flex-col sm:px-10 md:rounded-[52px] md:px-12 md:pt-32 lg:flex lg:min-h-[34rem] lg:items-center lg:px-0 lg:pb-12 lg:pt-[7.5rem] xl:aspect-[1856/830] xl:min-h-0 xl:pt-[8.5rem]">
 
