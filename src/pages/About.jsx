@@ -1,5 +1,6 @@
 import AboutHero from "../components/AboutUs/AboutHero";
 import AboutStory from "../components/AboutUs/AboutStory";
+import ChoosingUs from "../components/AboutUs/ChoosingUs";
 import Journey from "../components/AboutUs/Journey";
 import OurPurpose from "../components/AboutUs/OurPurpose";
 
@@ -10,6 +11,7 @@ export default function About() {
       <AboutStory />
       <Journey />
       <OurPurpose />
+      <ChoosingUs />
     </>
   );
 }

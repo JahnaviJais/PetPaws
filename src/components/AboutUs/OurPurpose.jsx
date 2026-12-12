@@ -85,7 +85,7 @@ const aspirations = [
 
 export default function OurPurpose() {
   return (
-    <section className="bg-cream px-5 py-12 sm:px-8 md:px-12 lg:px-[5%] lg:py-[4vw]">
+    <section className="bg-cream px-5 pt-10 pb-8 sm:px-8 sm:pt-10 sm:pb-9 md:px-12 md:pt-10 md:pb-9 lg:px-[5%] lg:pt-[4vw] lg:pb-[3vw]">
 
       <div className="mx-auto max-w-[1800px]">
 
