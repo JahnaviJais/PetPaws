@@ -4,6 +4,7 @@ import WhyChooseUs from "../components/home/WhyChooseUs";
 import PetCareTips from "../components/home/PetCareTips";
 import ContactInfo from "../components/home/ContactInfo";
 import PopularProducts from "../components/home/PopularProducts";
+import Testimonials from "../components/home/Testimonials";
 
 export default function Home() {
   return (
@@ -12,6 +13,7 @@ export default function Home() {
       <Services/>
       <WhyChooseUs />
       <PopularProducts/>
+      <Testimonials />
       <PetCareTips />
       <ContactInfo />
     </>
