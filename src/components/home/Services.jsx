@@ -29,7 +29,7 @@ const services = [
 export default function Services() {
   return (
     <section className="bg-cream">
-      <div className="mx-auto max-w-[1920px] px-4 py-12 sm:px-8 md:py-16 lg:px-[min(5vw,96px)] lg:py-[min(5.2vw,100px)]">
+      <div className="mx-auto max-w-[1920px] px-4 pb-12 pt-6 sm:px-8 md:pb-16 md:pt-8 lg:px-[min(5vw,96px)] lg:pb-[min(5.2vw,100px)] lg:pt-[min(1.6vw,30px)]">
         <SectionIntro
           eyebrow="What we offer"
           title="Everything Your Pet Needs, All in One Place."

@@ -49,7 +49,7 @@ export default function WhyChooseUs() {
           {promises.map(({ title, text }, i) => (
             <li
               key={title}
-              className="flex gap-4 border-t border-tan pb-8 pt-6 last:pb-0! md:pb-14 md:pt-7 lg:gap-0 lg:pb-[min(3.44vw,66px)] lg:pt-[min(1.4vw,27px)]"
+              className="flex gap-4 border-t border-tan py-6 last:pb-0! md:py-9 lg:gap-0 lg:py-[min(2.4vw,46px)]"
             >
               <span className="w-10 shrink-0 text-xl font-extrabold leading-[1.45] sm:w-16 md:w-20 md:text-2xl lg:w-[min(5.3vw,102px)] lg:text-fluid-title">
                 {String(i + 1).padStart(2, "0")}
