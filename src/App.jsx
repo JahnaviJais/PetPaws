@@ -8,10 +8,13 @@ import PetGrooming from "./pages/PetGrooming";
 import PetBoarding from "./pages/PetBoarding";
 import Blog from "./pages/Blog";
 import Contact from "./pages/Contact";
+import ScrollToTop from "./components/ui/ScrollToTop";
 
 function App() {
   return (
-    <Routes>
+    <>
+      <ScrollToTop />
+      <Routes>
       <Route element={<MainLayout />}>
         <Route path="/" element={<Home />} />
         <Route path="/products" element={<OurProducts />} />
@@ -23,6 +26,8 @@ function App() {
         <Route path="/contact" element={<Contact />} />
       </Route>
     </Routes>
+    </>
+    
   )
 }
 export default App

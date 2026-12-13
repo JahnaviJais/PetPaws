@@ -30,14 +30,9 @@ const defaultFaqs = [
 ];
 
 export default function FAQ({ faqs = defaultFaqs }) {
-  // Figma shows every answer open, so start with all indexes open.
-  // Use useState([]) to start collapsed, or useState([0]) to open only the first.
-  const [openItems, setOpenItems] = useState(() => faqs.map((_, i) => i));
+  const [openIndex, setOpenIndex] = useState(0);
 
-  const toggle = (i) =>
-    setOpenItems((items) =>
-      items.includes(i) ? items.filter((n) => n !== i) : [...items, i]
-    );
+  const toggle = (i) => setOpenIndex((current) => (current === i ? null : i));
 
   return (
     <section className="bg-cream px-4 pb-14 pt-12 sm:px-8 md:pt-14 lg:px-[min(5vw,96px)] lg:pb-[min(4.7vw,90px)] lg:pt-[min(3.75vw,72px)]">
@@ -55,18 +50,18 @@ export default function FAQ({ faqs = defaultFaqs }) {
         {/* Accordion */}
         <div className="mt-8 flex flex-col gap-3 md:mt-10 md:gap-4 lg:mt-[min(3.2vw,62px)] lg:gap-[min(0.94vw,18px)]">
           {faqs.map(({ question, answer }, i) => {
-            const isOpen = openItems.includes(i);
+            const isOpen = openIndex === i;
             const panelId = `faq-panel-${i}`;
 
             return (
-              <div key={question} className="border border-line bg-white">
+              <div key={question} className="rounded-lg border border-line bg-white lg:rounded-[min(0.83vw,16px)]">
                 <h3>
                   <button
                     type="button"
                     onClick={() => toggle(i)}
                     aria-expanded={isOpen}
                     aria-controls={panelId}
-                    className={`flex w-full items-start justify-between gap-4 px-5 pt-5 text-left md:px-9 lg:px-[min(1.9vw,36px)] lg:pt-[min(1.1vw,21px)] ${
+                    className={`flex w-full items-start justify-between rounded-[inherit] gap-4 px-5 pt-5 text-left md:px-9 lg:px-[min(1.9vw,36px)] lg:pt-[min(1.1vw,21px)] ${
                       isOpen ? "pb-2" : "pb-5"
                     }`}
                   >

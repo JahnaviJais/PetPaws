@@ -41,7 +41,6 @@ export default function ContactHero() {
               </Button>
               <Button to="/services" variant="light" size="sm">
                 Explore our services
-                <ArrowRight className="size-4 md:size-5" />
               </Button>
             </div>
           </div>
