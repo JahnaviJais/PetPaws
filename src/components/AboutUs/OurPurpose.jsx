@@ -127,11 +127,13 @@ export default function OurPurpose() {
           <PurposeList
             title="Key Commitments"
             items={commitments}
+            iconBackground="bg-[#E4E7B5]"
           />
 
           <PurposeList
             title="Our Aspirations"
             items={aspirations}
+            iconBackground="bg-[#FBDDB2]"
           />
 
         </div>

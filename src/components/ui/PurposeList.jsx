@@ -1,5 +1,4 @@
-
-export default function PurposeList({ title, items }) {
+export default function PurposeList({ title, items, iconBackground = "bg-[#E8EBD4]" }) {
   return (
     <div className="flex flex-col">
 
@@ -19,7 +18,7 @@ export default function PurposeList({ title, items }) {
               className="flex items-center gap-3"
             >
               {/* Icon */}
-              <div className="flex size-8 shrink-0 items-center justify-center rounded-lg bg-[#E8EBD4]">
+              <div className={`flex size-8 shrink-0 items-center justify-center rounded-lg ${iconBackground}`}>
                 <Icon className="size-4 stroke-[1.7]" />
               </div>
 
