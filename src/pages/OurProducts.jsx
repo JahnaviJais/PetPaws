@@ -1,3 +1,11 @@
+import PopularProducts from "../components/home/PopularProducts";
+import ClosingCTA from "../components/products/ClosingCTA";
+
 export default function OurProducts() {
-  return <h1 className="p-8 text-center text-4xl font-bold">Our Products</h1>;
+  return (
+    <>
+      <PopularProducts />
+      <ClosingCTA />
+    </>
+  );
 }
