@@ -18,7 +18,7 @@ function Field({ label, id, as: Tag = "input", className = "", ...props }) {
       <Tag
         id={id}
         name={id}
-        className={`w-full border border-forest bg-cream px-5 text-base leading-[1.4] text-forest placeholder:text-forest/70 focus:outline-none focus:ring-2 focus:ring-ochre lg:px-[min(1.04vw,20px)] lg:text-[clamp(12px,0.9375vw,18px)] ${
+        className={`w-full border border-forest/30 bg-cream px-5 text-base leading-[1.4] text-forest placeholder:text-forest/70 focus:outline-none focus:ring-2 focus:ring-ochre lg:px-[min(1.04vw,20px)] lg:text-[clamp(12px,0.9375vw,18px)] ${
           isTextarea
             ? "min-h-40 resize-y rounded-[20px] py-4 lg:h-[min(10.68vw,205px)] lg:min-h-0 lg:rounded-[min(1.04vw,20px)] lg:py-[min(0.83vw,16px)]"
             : "rounded-full py-4 lg:h-[min(3.59vw,69px)] lg:py-0"

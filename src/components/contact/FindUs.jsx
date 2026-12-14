@@ -1,14 +1,19 @@
 import { ArrowRight } from "lucide-react";
-import mapImage from "../../assets/contact/map.jpg";
-import mapPin from "../../assets/contact/map-pin.svg";
 
-// Placeholder address: replace with the real one
-const DIRECTIONS_URL =
-  "https://www.google.com/maps/search/?api=1&query=123+Pawprint+Lane+Brookfield+NY+10001";
+// Placeholder location (Chowk, Lucknow): replace with the clinic's real address later
+const LOCATION = "Chowk, Lucknow, Uttar Pradesh, India";
+
+const EMBED_URL = `https://www.google.com/maps?q=${encodeURIComponent(
+  LOCATION
+)}&z=15&output=embed`;
+
+const DIRECTIONS_URL = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(
+  LOCATION
+)}`;
 
 export default function FindUs() {
   return (
-    <section className="bg-cream px-4 py-12 sm:px-8 md:py-16 lg:px-[min(5vw,96px)] lg:pb-[min(5vw,95px)] lg:pt-[min(2.6vw,50px)]">
+    <section className=" px-4 py-12 sm:px-8 md:py-16 lg:px-[min(5vw,96px)] lg:pb-[min(5vw,95px)] lg:pt-[min(2.6vw,50px)]">
       <div className="mx-auto max-w-[1728px]">
         {/* Intro */}
         <p className="mb-3 text-base font-bold uppercase leading-[1.45] lg:mb-[min(0.78vw,15px)] lg:text-fluid-eyebrow">
@@ -39,21 +44,18 @@ export default function FindUs() {
           </a>
         </div>
 
-        {/* Map */}
-        <div className="relative mt-8 h-72 overflow-hidden rounded-[2rem] sm:h-96 md:mt-10 md:rounded-[40px] lg:mt-[min(3vw,57px)] lg:h-[min(27vw,520px)]">
-          <img
-            src={mapImage}
-            alt="Map showing the location of the Pet Paws clinic"
-            loading="lazy"
-            className="absolute inset-0 size-full object-cover object-[38.9%_50%]"
-          />
-          <img
-            src={mapPin}
-            alt=""
-            aria-hidden="true"
-            className="absolute left-[38.9%] top-1/2 size-14 -translate-x-1/2 -translate-y-1/2 sm:size-20 lg:size-[min(5.2vw,100px)]"
-          />
-        </div>
+        {/* Live Google Map */}
+{/* Live Google Map */}
+<div className="relative mt-8 h-72 w-full overflow-hidden rounded-[2rem] bg-sand sm:h-96 md:mt-10 md:rounded-[40px] lg:mt-[min(3vw,57px)] lg:h-[min(27vw,520px)]">
+  <iframe
+    title="Pet Paws Location"
+    src={EMBED_URL}
+    className="absolute left-0 top-0 h-full w-full border-0"
+    referrerPolicy="no-referrer-when-downgrade"
+    allowFullScreen
+    loading="lazy"
+  />
+</div>
       </div>
     </section>
   );

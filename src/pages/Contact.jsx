@@ -4,6 +4,7 @@ import ContactForm from "../components/contact/ContactForm";
 import BusinessHours from "../components/contact/BusinessHours";
 
 import FAQ from "../components/FAQ";
+import FindUs from "../components/contact/FindUs";
 
 export default function Contact() {
   return (
@@ -11,8 +12,8 @@ export default function Contact() {
       <ContactHero />
       <ContactMethods />
       <ContactForm />
+      <FindUs/>
       <BusinessHours />
-     
       <FAQ />
     </>
   );
