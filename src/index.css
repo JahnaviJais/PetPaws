@@ -43,3 +43,19 @@
 body {
   @apply bg-cream text-forest font-sans;
 }
+
+@keyframes approachSlideUp {
+  from {
+    opacity: 0;
+    transform: translateY(25px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.approach-description {
+  animation: approachSlideUp 0.45s ease-out both;
+}
