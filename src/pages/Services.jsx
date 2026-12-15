@@ -1,3 +1,11 @@
+import VeterinaryHero from "../components/OurServices/VeterinaryHero";
+import VeterinaryServices from "../components/OurServices/VeterinaryServices";
+
 export default function Services() {
-  return <h1 className="p-8 text-center text-4xl font-bold">Services</h1>;
+  return (
+      <>
+        <VeterinaryHero />
+        <VeterinaryServices />
+      </>
+  );
 }

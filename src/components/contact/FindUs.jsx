@@ -4,11 +4,11 @@ import { ArrowRight } from "lucide-react";
 const LOCATION = "Chowk, Lucknow, Uttar Pradesh, India";
 
 const EMBED_URL = `https://www.google.com/maps?q=${encodeURIComponent(
-  LOCATION
+  LOCATION,
 )}&z=15&output=embed`;
 
 const DIRECTIONS_URL = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(
-  LOCATION
+  LOCATION,
 )}`;
 
 export default function FindUs() {
@@ -45,17 +45,16 @@ export default function FindUs() {
         </div>
 
         {/* Live Google Map */}
-{/* Live Google Map */}
-<div className="relative mt-8 h-72 w-full overflow-hidden rounded-[2rem] bg-sand sm:h-96 md:mt-10 md:rounded-[40px] lg:mt-[min(3vw,57px)] lg:h-[min(27vw,520px)]">
-  <iframe
-    title="Pet Paws Location"
-    src={EMBED_URL}
-    className="absolute left-0 top-0 h-full w-full border-0"
-    referrerPolicy="no-referrer-when-downgrade"
-    allowFullScreen
-    loading="lazy"
-  />
-</div>
+        <div className="relative mt-8 h-72 w-full overflow-hidden rounded-[2rem] bg-sand sm:h-96 md:mt-10 md:rounded-[40px] lg:mt-[min(3vw,57px)] lg:h-[min(27vw,520px)]">
+          <iframe
+            title="Pet Paws Location"
+            src={EMBED_URL}
+            className="absolute left-0 top-0 h-full w-full border-0"
+            referrerPolicy="no-referrer-when-downgrade"
+            allowFullScreen
+            loading="lazy"
+          />
+        </div>
       </div>
     </section>
   );
