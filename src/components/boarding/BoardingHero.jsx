@@ -18,8 +18,8 @@ export default function BoardingHero() {
 
           {/* Text */}
           <div className="relative z-20 flex flex-col items-start px-6 sm:px-12 lg:w-[54%] lg:p-0 lg:pl-[3.4%]">
-            <span className="mb-4 rounded-full bg-cream px-5 py-2 text-base font-bold uppercase lg:mb-5 lg:px-4 lg:py-1.5 lg:text-base">
-              Pet Boarding &amp; Care
+            <span className="mb-4 rounded-full bg-cream px-3 py-1 text-[8px] font-bold uppercase tracking-wide text-forest sm:px-3.5 sm:text-[10px] lg:mb-5 lg:text-[12px]">
+               Pet Boarding &amp; Care
             </span>
 
             <h1 className="mb-4 text-4xl font-extrabold leading-[1.08] sm:text-6xl lg:mb-5 lg:max-w-[11.5em] lg:text-[clamp(2.5rem,4.1vw,5rem)]">

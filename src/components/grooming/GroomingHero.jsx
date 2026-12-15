@@ -6,7 +6,7 @@ export default function GroomingHero() {
   return (
     <section className="overflow-x-clip px-2 pb-8 pt-2 sm:px-4 lg:pb-[3vw] xl:pt-4">
       <div className="mx-auto">
-        <div className="relative rounded-[2rem] bg-ochre pb-10 pt-24 md:rounded-[52px] md:pt-28 lg:flex lg:min-h-[34rem] lg:items-center lg:px-0 lg:pb-12 lg:pt-[7.5rem] xl:aspect-[1856/830] xl:min-h-0 xl:pt-[8.5rem]">
+        <div className="relative overflow-hidden rounded-[2rem] bg-ochre pb-0 pt-24 md:rounded-[52px] md:pt-28 lg:flex lg:min-h-[34rem] lg:items-center lg:px-0 lg:pb-12 lg:pt-[7.5rem] xl:aspect-[1856/830] xl:min-h-0 xl:pt-[8.5rem]">
           {/* Paw pattern clipped to hero card */}
           <div className="pointer-events-none absolute inset-0 overflow-hidden rounded-[inherit]">
             <img
@@ -18,7 +18,7 @@ export default function GroomingHero() {
 
           {/* Left Copy */}
           <div className="relative z-20 flex flex-col items-start px-6 sm:px-12 lg:w-[56%] lg:p-0 lg:pl-[3.6%]">
-            <span className="mb-4 rounded-full bg-cream px-4 py-1.5 text-xs font-bold uppercase text-forest sm:text-sm lg:mb-5 lg:text-base">
+            <span className="mb-4 rounded-full bg-cream px-3 py-1 text-[8px] font-bold uppercase tracking-wide text-forest sm:px-3.5 sm:text-[10px] lg:mb-5 lg:text-[12px]">
               Professional Pet Grooming
             </span>
 
@@ -39,14 +39,14 @@ export default function GroomingHero() {
             </Button>
           </div>
 
-          {/* Right Arch + Dog Image matching site hero style */}
-          <div className="relative z-10 mx-auto mt-10 flex aspect-[4/3.6] w-[82%] max-w-[380px] items-end justify-center lg:absolute lg:bottom-[5%] lg:right-[4.5%] lg:m-0 lg:h-[78%] lg:w-[36%] lg:max-w-none">
-            <div className="absolute inset-x-[4%] bottom-0 top-[6%] rounded-t-full rounded-b-[1.5rem] bg-cream" />
+          {/* Right Arch + Dog Image sized to account for transparent top padding */}
+          <div className="relative z-10 mx-auto mt-10 flex aspect-[4/3.8] w-[84%] max-w-[400px] items-end justify-center lg:absolute lg:bottom-0 lg:right-[4.5%] lg:m-0 lg:h-[80%] lg:w-[35%] lg:max-w-none">
+            <div className="absolute inset-x-[4%] bottom-[7%] top-[4%] rounded-t-full rounded-b-[1.25rem] bg-cream" />
             <img
               src={missionDog}
-              alt="A happy, freshly groomed dog smiling"
+              alt="A happy golden retriever holding a pink flower"
               fetchPriority="high"
-              className="pointer-events-none relative z-10 w-[94%] max-w-none object-contain object-bottom"
+              className="pointer-events-none relative z-10 h-[125%] w-auto max-w-none -translate-x-[4%] object-contain object-bottom"
             />
           </div>
         </div>
@@ -54,3 +54,4 @@ export default function GroomingHero() {
     </section>
   );
 }
+

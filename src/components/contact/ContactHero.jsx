@@ -19,9 +19,12 @@ export default function ContactHero() {
 
           {/* Text */}
           <div className="relative z-20 flex flex-col items-start px-6 sm:px-12 lg:w-[58%] lg:p-0 lg:pl-[3.4%]">
-            <span className="mb-4 rounded-full bg-cream px-5 py-2 text-base font-bold uppercase lg:mb-5 lg:px-4 lg:py-1.5 lg:text-base">
+            
+            <span className="mb-4 rounded-full bg-cream px-3 py-1 text-[8px] font-bold uppercase tracking-wide text-forest sm:px-3.5 sm:text-[10px] lg:mb-5 lg:text-[12px]">
               Pet Paws
             </span>
+         
+
 
             <h1 className="mb-4 text-4xl font-extrabold leading-[1.08] sm:text-6xl lg:mb-5 lg:text-[clamp(2.5rem,4.1vw,5rem)]">
               We&rsquo;re Just a <span className="text-cream">Paw Away!</span>

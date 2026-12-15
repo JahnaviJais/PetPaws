@@ -41,9 +41,12 @@ export default function ProductsHero() {
 
           {/* Left Text */}
           <div className="relative z-20 flex flex-col items-start px-6 pb-4 sm:px-12 lg:w-[54%] lg:p-0 lg:pl-[3.8%]">
-            <p className="mb-3 text-xs font-bold uppercase tracking-[0.14em] text-forest/90 sm:text-sm lg:mb-4 lg:text-base">
+            {/* <p className="mb-3 text-xs font-bold uppercase tracking-[0.14em] text-forest/90 sm:text-sm lg:mb-4 lg:text-base">
               The Pet Paws Collection
-            </p>
+            </p> */}
+            <span className="mb-4 rounded-full bg-cream px-3 py-1 text-[8px] font-bold uppercase tracking-wide text-forest sm:px-3.5 sm:text-[10px] lg:mb-5 lg:text-[12px]">
+              The Pet Paws Collection
+            </span>
 
             <h1 className="mb-4 max-w-[12em] text-4xl font-extrabold leading-[1.06] text-forest sm:text-5xl md:text-6xl lg:mb-5 lg:text-[clamp(2.5rem,4vw,4.75rem)]">
               Everything Your Pet Needs, All in One Place.
