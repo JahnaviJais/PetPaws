@@ -1,8 +1,28 @@
 import { ArrowRight } from "lucide-react";
 import Button from "../ui/Button";
 import pawPattern from "../../assets/paw-pattern.png";
-import heroPets from "../../assets/home/hero-pets.png";
-import { trustHighlights } from "../../data/productsData";
+import heroPets from "../../assets/shop/hero-pets.png";
+
+const trustHighlights = [
+  {
+    number: "01",
+    title: "Selected with Care",
+    description: "Products chosen with your pet's needs in mind.",
+    bgClass: "bg-[#F6E8D0]",
+  },
+  {
+    number: "02",
+    title: "For Every Little Paw",
+    description: "Explore essentials for different pets and needs.",
+    bgClass: "bg-[#E5EFEA]",
+  },
+  {
+    number: "03",
+    title: "Everyday Pet Happiness",
+    description: "Little finds to make pet parenting easier.",
+    bgClass: "bg-[#F6E6E2]",
+  },
+];
 
 export default function ProductsHero() {
   return (
