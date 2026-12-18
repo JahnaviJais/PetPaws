@@ -30,8 +30,8 @@ const groomingBenefits = [
 export default function WhyGroomingMatters() {
   return (
     <section className="grid grid-cols-1 lg:grid-cols-2">
-      {/* Left Column: Light Background + Intro + Bottom Pets Image */}
-      <div className="flex flex-col justify-between bg-[#FCFBF7]">
+      {/* Left Column: Light Background + Intro + Full-Bleed Bottom Pets Image */}
+      <div className="flex flex-col justify-between bg-[#F7F6F1]">
         <div className="px-5 pb-8 pt-12 sm:px-8 md:pt-14 lg:pb-10 lg:pl-[max(5vw,calc((100vw-1728px)/2+5vw))] lg:pr-12 lg:pt-[min(4.5vw,84px)] xl:pr-16">
           <p className="text-xs font-bold uppercase tracking-[0.12em] text-bark sm:text-sm lg:text-fluid-eyebrow">
             The Importance of Grooming
@@ -48,18 +48,20 @@ export default function WhyGroomingMatters() {
             prevent discomfort, and keep them feeling their best every day.
           </p>
 
-          <p className="mt-7 text-base font-extrabold text-forest sm:text-lg lg:mt-9 lg:text-fluid-lead">
-            Good habits. Happier paws.
-          </p>
+          <div className="mt-7 border-t border-tan/50 pt-5 lg:mt-9 lg:pt-6">
+            <p className="text-base font-extrabold text-forest sm:text-lg lg:text-fluid-lead">
+              Good habits. Happier paws.
+            </p>
+          </div>
         </div>
 
-        {/* Bottom Dog & Cat Photo Band */}
-        <div className="flex items-end justify-center bg-[#EEF0F2] px-6 pt-6 sm:px-10 sm:pt-8">
+        {/* Full-Bleed Bottom Dog & Cat Photo Band */}
+        <div className="w-full overflow-hidden bg-[#EEF0F2]">
           <img
             src={beagleKitten}
             alt="A clean, happy dog and cat relaxing together"
             loading="lazy"
-            className="max-h-[260px] w-auto max-w-full object-contain object-bottom lg:max-h-[300px]"
+            className="block h-full w-full object-cover object-bottom"
           />
         </div>
       </div>
