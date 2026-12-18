@@ -20,7 +20,7 @@ export default function Blog() {
       <BlogExploreArticles onSelectArticle={setSelectedArticle} />
       <FreshReads onSelectArticle={setSelectedArticle} />
       <QuickPetTips />
-      {/* <BlogNewsletter /> */}
+      <BlogNewsletter />
       <BlogClosingCTA />
 
       <BlogArticleModal

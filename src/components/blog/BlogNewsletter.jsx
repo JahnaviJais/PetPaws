@@ -1,8 +1,7 @@
 import { useState } from "react";
 import { Check } from "lucide-react";
 import { newsletterFeatures } from "../../data/blogData";
-import missionDog from "../../assets/AboutUs/mission-dog.png";
-import visionCat from "../../assets/AboutUs/vision-cat.png";
+import newsletterImg from "../../assets/blog/newsletterImg.png";
 
 export default function BlogNewsletter() {
   const [email, setEmail] = useState("");
@@ -64,102 +63,107 @@ export default function BlogNewsletter() {
         </div>
       </div>
 
-      {/* Bottom Soft Visual Subscribe Band with Peeking Dog & Cat */}
-      <div className="relative overflow-hidden bg-[#F7F3EE] pt-10 sm:pt-12 lg:pt-16">
-        {/* Soft Sage Curved Corner Shapes */}
-        <div
-          aria-hidden="true"
-          className="pointer-events-none absolute -left-24 top-0 size-72 rounded-full bg-sage/85 sm:size-96 lg:-left-16 lg:size-[440px]"
-        />
-        <div
-          aria-hidden="true"
-          className="pointer-events-none absolute -right-24 top-0 size-72 rounded-full bg-sage/85 sm:size-96 lg:-right-16 lg:size-[440px]"
-        />
-
-        {/* Headline + Peeking Pets */}
-        <div className="relative z-10 mx-auto max-w-[1728px] px-4 sm:px-8">
-          <div className="text-center">
+      {/* Bottom Visual Subscribe Band built around newsletterImg.png */}
+      <div className="bg-gradient-to-b from-[#faf1ea] from-70% to-[#f5eee6]">
+        <div className="relative mx-auto max-w-[1920px]">
+          {/* Mobile heading stacked above artwork so pets stay clear and readable */}
+          <div className="px-4 pb-2 pt-10 text-center md:hidden">
             <p className="text-[11px] font-bold uppercase tracking-[0.14em] text-ochre sm:text-xs">
               A Little Tip Can Make a Big Difference
             </p>
-            <h3 className="mt-2 text-2xl font-extrabold leading-tight text-forest sm:text-3xl lg:text-fluid-title">
+            <h3 className="mt-2 text-balance text-2xl font-extrabold leading-tight text-forest sm:text-3xl">
               Join the Pet Paws newsletter.
             </h3>
           </div>
 
-          {/* Left Dog & Right Cat peeking over the form shelf */}
-          <div className="mt-6 flex items-end justify-between gap-4 sm:px-4 lg:mt-4 lg:px-8">
+          {/* Artwork stage */}
+          <div className="relative">
             <img
-              src={missionDog}
-              alt="Smiling corgi peeking over the newsletter signup bar"
+              src={newsletterImg}
+              alt="A smiling golden retriever and curious tabby cat resting their paws over the newsletter signup bar"
               loading="lazy"
-              className="pointer-events-none h-[120px] w-auto object-contain object-bottom sm:h-[165px] lg:h-[225px]"
+              className="block aspect-[1911/1076] w-full select-none object-cover"
             />
-            <img
-              src={visionCat}
-              alt="Curious tabby cat peeking over the newsletter signup bar"
-              loading="lazy"
-              className="pointer-events-none h-[110px] w-auto object-contain object-bottom sm:h-[155px] lg:h-[210px]"
+            {/* Soft mobile edge fades so header & form shelf merge seamlessly */}
+            <div
+              aria-hidden="true"
+              className="pointer-events-none absolute inset-x-0 top-0 h-8 bg-gradient-to-b from-[#faf1ea] to-transparent md:hidden"
             />
-          </div>
-        </div>
+            <div
+              aria-hidden="true"
+              className="pointer-events-none absolute inset-x-0 bottom-0 h-6 bg-gradient-to-t from-[#f5eee6] to-transparent md:hidden"
+            />
 
-        {/* Rounded Foreground Form Shelf */}
-        <div className="relative z-20 -mt-3 rounded-t-[2.5rem] bg-[#F2ECE3] px-4 pb-12 pt-8 sm:-mt-5 sm:rounded-t-[3.5rem] sm:pb-14 sm:pt-10 lg:px-8 lg:pb-16 lg:pt-12">
-          <div className="mx-auto max-w-[540px] text-center">
-            {submittedEmail ? (
-              <div className="inline-flex items-center gap-2.5 rounded-full bg-cream px-6 py-3.5 text-sm font-bold text-forest shadow-xs sm:text-base">
-                <span className="flex size-6 shrink-0 items-center justify-center rounded-full bg-forest text-cream">
-                  <Check className="size-3.5" aria-hidden="true" />
-                </span>
-                <span>
-                  Thank you for subscribing! Updates will go to{" "}
-                  <strong className="font-extrabold">{submittedEmail}</strong>.
-                </span>
-              </div>
-            ) : (
-              <form
-                onSubmit={handleSubmit}
-                noValidate
-                className="flex flex-col gap-3 rounded-3xl bg-cream p-2 shadow-xs sm:flex-row sm:items-center sm:rounded-full sm:p-1.5"
-              >
-                <label htmlFor="newsletter-email" className="sr-only">
-                  Email address
-                </label>
-                <input
-                  id="newsletter-email"
-                  type="email"
-                  value={email}
-                  onChange={(e) => {
-                    setEmail(e.target.value);
-                    if (error) setError("");
-                  }}
-                  placeholder="Your email address"
-                  autoComplete="email"
-                  className="min-h-[44px] flex-1 bg-transparent px-4 text-sm font-medium text-forest placeholder:text-forest/50 focus:outline-none sm:text-base"
-                />
-                <button
-                  type="submit"
-                  className="min-h-[44px] cursor-pointer whitespace-nowrap rounded-full bg-ochre px-7 py-2.5 text-sm font-bold text-forest transition-opacity hover:opacity-90 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-forest sm:text-base"
-                >
-                  Subscribe
-                </button>
-              </form>
-            )}
-
-            {error && (
-              <p
-                role="alert"
-                className="mt-2.5 text-xs font-bold text-[#9E3A26] sm:text-sm"
-              >
-                {error}
+            {/* Tablet/Desktop headline positioned in the open space between the dog and cat */}
+            <div className="pointer-events-none absolute left-[52%] top-[39%] hidden w-[32%] -translate-x-1/2 -translate-y-1/2 text-center md:block">
+              <p className="text-[clamp(0.625rem,0.78vw,0.9rem)] font-bold uppercase tracking-[0.13em] text-ochre">
+                A Little Tip Can Make a Big Difference
               </p>
-            )}
+              <h3 className="mt-[clamp(0.35rem,0.7vw,0.85rem)] text-balance text-[clamp(1.25rem,2.5vw,3rem)] font-extrabold leading-[1.1] text-forest">
+                Join the Pet Paws newsletter.
+              </h3>
+            </div>
+          </div>
 
-            <p className="mt-3 text-xs text-forest/65">
-              By subscribing, you agree to our Privacy Policy. Unsubscribe
-              anytime.
-            </p>
+          {/* Single accessible signup form:
+              - Mobile (< md): stacked seamlessly on matching #f5eee6 shelf below image
+              - Tablet/Desktop (md+): overlaid directly onto the curved cream shelf (bottom ~25%) */}
+          <div className="bg-[#f5eee6] px-4 pb-12 pt-2 md:absolute md:inset-x-0 md:bottom-0 md:flex md:h-[24.5%] md:flex-col md:items-center md:justify-center md:bg-transparent md:px-6 md:py-0">
+            <div className="mx-auto w-full max-w-[min(92vw,540px)] text-center md:max-w-[clamp(420px,36vw,560px)]">
+              {submittedEmail ? (
+                <div className="inline-flex items-center gap-2.5 rounded-full border border-tan/40 bg-[#fffdf9] px-5 py-3 text-sm font-bold text-forest shadow-[0_10px_28px_rgba(41,50,38,0.08)] sm:px-6 sm:py-3.5 sm:text-base">
+                  <span className="flex size-6 shrink-0 items-center justify-center rounded-full bg-forest text-cream">
+                    <Check className="size-3.5" aria-hidden="true" />
+                  </span>
+                  <span>
+                    Thank you for subscribing! Updates will go to{" "}
+                    <strong className="font-extrabold">{submittedEmail}</strong>.
+                  </span>
+                </div>
+              ) : (
+                <form
+                  onSubmit={handleSubmit}
+                  noValidate
+                  className="flex flex-col gap-2.5 rounded-3xl border border-tan/40 bg-[#fffdf9] p-2 shadow-[0_10px_28px_rgba(41,50,38,0.08)] sm:flex-row sm:items-center sm:rounded-full sm:p-1.5"
+                >
+                  <label htmlFor="newsletter-email" className="sr-only">
+                    Email address
+                  </label>
+                  <input
+                    id="newsletter-email"
+                    type="email"
+                    value={email}
+                    onChange={(e) => {
+                      setEmail(e.target.value);
+                      if (error) setError("");
+                    }}
+                    placeholder="Your email address"
+                    autoComplete="email"
+                    className="min-h-[44px] flex-1 bg-transparent px-4 text-sm font-medium text-forest placeholder:text-forest/50 focus:outline-none md:min-h-[40px] lg:min-h-[46px] sm:text-base"
+                  />
+                  <button
+                    type="submit"
+                    className="min-h-[44px] cursor-pointer whitespace-nowrap rounded-full bg-ochre px-7 py-2.5 text-sm font-bold text-forest transition-colors hover:bg-[#b87f28] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-forest md:min-h-[40px] md:px-6 lg:min-h-[46px] lg:px-8 sm:text-base"
+                  >
+                    Subscribe
+                  </button>
+                </form>
+              )}
+
+              {error && (
+                <p
+                  role="alert"
+                  className="mt-2 text-xs font-bold text-[#9E3A26] sm:text-sm"
+                >
+                  {error}
+                </p>
+              )}
+
+              <p className="mt-2.5 text-xs text-forest/65 md:mt-[clamp(0.4rem,0.65vw,0.85rem)] lg:text-[13px]">
+                By subscribing, you agree to our Privacy Policy. Unsubscribe
+                anytime.
+              </p>
+            </div>
           </div>
         </div>
       </div>
