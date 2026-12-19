@@ -11,7 +11,7 @@ export const product = defineType({
       title: 'Product ID',
       type: 'string',
       description: 'Example: dry-dog-food',
-      validation: (Rule) => Rule.required().unique(),
+      validation: (Rule) => Rule.required(),
     }),
 
     defineField({
@@ -35,7 +35,6 @@ export const product = defineType({
       options: {
         hotspot: true,
       },
-      validation: (Rule) => Rule.required(),
     }),
 
     defineField({

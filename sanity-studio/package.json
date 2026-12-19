@@ -9,13 +9,17 @@
     "deploy": "sanity deploy",
     "deploy-graphql": "sanity graphql deploy",
     "dev": "sanity dev",
-    "start": "sanity start"
+    "start": "sanity start",
+    "migrate:products": "node scripts/migrateProducts.js"
   },
   "keywords": [
     "sanity"
   ],
   "dependencies": {
+    "@babel/parser": "^7.29.21",
+    "@sanity/client": "^8.18.0",
     "@sanity/vision": "^7.1.0",
+    "dotenv": "^18.0.10",
     "react": "^19.2.4",
     "react-dom": "^19.2.4",
     "sanity": "^7.1.0",

@@ -11,7 +11,7 @@ export const productCategory = defineType({
       title: 'Category ID',
       type: 'string',
       description: 'Example: food-treats',
-      validation: (Rule) => Rule.required().unique(),
+      validation: (Rule) => Rule.required(),
     }),
 
     defineField({
