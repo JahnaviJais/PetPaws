@@ -6,6 +6,9 @@ import playtimeImg from "../assets/home/playtime.jpg";
 import petVisitImg from "../assets/home/pet-visit.jpg";
 import puppyKittenImg from "../assets/home/why-choose-us.jpg";
 import seniorCareImg from "../assets/OurServices/senior-care.png";
+import playtime from "../assets/blog/playtimeImg.png";
+import petVisit from "../assets/blog/pet-visit.png";
+import nutrition from "../assets/blog/nutrition.png";
 
 export const blogCategories = [
   "All Categories",
@@ -26,7 +29,7 @@ export const blogArticles = [
     title: "Signs Your Pet May Need a Checkup",
     author: "Sarah Miller",
     readTime: "4 min read",
-    image: consultationImg,
+    image: playtime,
     cardImage: petVisitImg,
     excerpt:
       "Learn to recognize subtle changes in energy, appetite, and daily habits so you can schedule timely care for your furry friend.",
@@ -44,7 +47,7 @@ export const blogArticles = [
     title: "Building a Balanced Feeding Routine",
     author: "Sarah Miller",
     readTime: "5 min read",
-    image: nutritionImg,
+    image: nutrition,
     cardImage: nutritionImg,
     excerpt:
       "Simple habits for consistent mealtimes, proper portions, and keeping fresh water available for every stage of life.",
@@ -62,7 +65,7 @@ export const blogArticles = [
     title: "A Brush, a Cuddle, a Healthier Coat",
     author: "Sarah Miller",
     readTime: "4 min read",
-    image: groomingAreaImg,
+    image: petVisit,
     cardImage: groomingAreaImg,
     excerpt:
       "How calm at-home brushing sessions reduce shedding, prevent tangles, and strengthen the bond with your companion.",
