@@ -29,11 +29,11 @@ export default function BlogNewsletter() {
             A Little Love in Your Inbox
           </p>
 
-          <h2 className="mt-2.5 max-w-[20em] text-3xl font-extrabold leading-[1.12] text-forest sm:text-4xl lg:mt-3 lg:text-fluid-h2">
+          <h2 className="mt-2.5 text-3xl font-extrabold leading-[1.12] text-forest sm:text-4xl lg:mt-3 lg:text-fluid-h2">
             A Little Pet Care Inspiration, Delivered to You.
           </h2>
 
-          <p className="mt-4 max-w-[78ch] text-sm leading-relaxed text-forest/80 sm:text-base lg:text-fluid-lead">
+          <p className="mt-4 max-w-[112ch] text-sm leading-relaxed text-forest/80 sm:text-base lg:text-fluid-lead">
             Good pet parenting starts with staying informed. Subscribe to our
             newsletter and receive helpful pet-care tips, expert insights,
             grooming advice, nutrition guidance, and the latest stories from Pet
@@ -45,9 +45,9 @@ export default function BlogNewsletter() {
             What&rsquo;s Waiting in Your Inbox?
           </h3>
 
-          <div className="mt-5 grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-4 lg:gap-8">
+          <div className="mt-6 grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-4 lg:gap-8">
             {newsletterFeatures.map((item) => (
-              <div key={item.number} className="border-t border-tan/75 pt-4">
+              <div key={item.number}>
                 <span className="text-xs font-bold tracking-wider text-bark tabular-nums sm:text-sm">
                   {item.number}
                 </span>
