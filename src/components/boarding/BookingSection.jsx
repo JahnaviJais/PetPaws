@@ -69,15 +69,37 @@ function SelectField({ label, id, placeholder, options }) {
   );
 }
 
-export default function BookingSection() {
-  const [sent, setSent] = useState(false);
+// Booking enquiries are emailed through FormSubmit (https://formsubmit.co).
+// Set VITE_BOOKING_EMAIL in .env (see below); swap in the client's email later.
+const BOOKING_EMAIL = import.meta.env.VITE_BOOKING_EMAIL;
+const BOOKING_ENDPOINT = `https://formsubmit.co/ajax/${BOOKING_EMAIL}`;
 
-  const handleSubmit = (e) => {
+export default function BookingSection() {
+  const [status, setStatus] = useState("idle"); // idle | sending | sent | error
+
+  const handleSubmit = async (e) => {
     e.preventDefault();
-    // TODO: send the booking enquiry to your backend or an email service
-    console.log("Booking enquiry:", Object.fromEntries(new FormData(e.currentTarget)));
-    e.currentTarget.reset();
-    setSent(true);
+    const form = e.currentTarget;
+    const data = new FormData(form);
+
+    // Extra FormSubmit settings
+    data.set("_subject", "New pet boarding enquiry - Pet Paws");
+    data.set("_template", "table");
+    data.set("_replyto", data.get("email"));
+
+    setStatus("sending");
+    try {
+      const res = await fetch(BOOKING_ENDPOINT, {
+        method: "POST",
+        headers: { Accept: "application/json" },
+        body: data,
+      });
+      if (!res.ok) throw new Error("Request failed");
+      form.reset();
+      setStatus("sent");
+    } catch {
+      setStatus("error");
+    }
   };
 
   return (
@@ -97,7 +119,7 @@ export default function BookingSection() {
           {/* Booking form */}
           <form
             onSubmit={handleSubmit}
-            onChange={() => setSent(false)}
+            onChange={() => status !== "sending" && setStatus("idle")}
             className="rounded-2xl bg-white/60 p-5 sm:p-7 lg:rounded-[min(1.25vw,24px)] lg:p-[min(2vw,38px)]"
           >
             <h3 className="text-2xl font-extrabold leading-[1.3] lg:text-fluid-title-sm">
@@ -188,14 +210,20 @@ export default function BookingSection() {
 
             <button
               type="submit"
-              className="mt-6 w-full rounded-full bg-ochre py-3.5 text-base font-bold uppercase text-forest transition-opacity hover:opacity-90 lg:mt-[min(1.4vw,26px)] lg:py-[min(0.9vw,17px)] lg:text-[clamp(0.9rem,1vw,1.2rem)]"
+              disabled={status === "sending"}
+              className="mt-6 w-full rounded-full bg-ochre py-3.5 text-base font-bold uppercase text-forest transition-opacity hover:opacity-90 disabled:opacity-60 lg:mt-[min(1.4vw,26px)] lg:py-[min(0.9vw,17px)] lg:text-[clamp(0.9rem,1vw,1.2rem)]"
             >
-              Check availability
+              {status === "sending" ? "Sending..." : "Check availability"}
             </button>
 
-            {sent && (
+            {status === "sent" && (
               <p role="status" className="mt-4 text-center text-base font-bold">
                 Thank you! We&rsquo;ll check availability and get back to you soon.
+              </p>
+            )}
+            {status === "error" && (
+              <p role="alert" className="mt-4 text-center text-base font-bold">
+                Something went wrong. Please try again in a moment.
               </p>
             )}
           </form>
