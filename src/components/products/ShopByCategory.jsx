@@ -1,7 +1,8 @@
 import { useEffect, useMemo, useRef, useState } from "react";
 import { Check, ChevronDown, SlidersHorizontal } from "lucide-react";
 import SectionIntro from "../ui/SectionIntro";
-import { productCategories } from "../../data/productsData";
+import { getShopCategories } from "../../queries/productQueries";
+import { urlFor } from "../../lib/sanity";
 
 export default function ShopByCategory({
   activeCategoryId,
@@ -12,16 +13,36 @@ export default function ShopByCategory({
   const [mobileFilterOpen, setMobileFilterOpen] = useState(false);
   const dropdownRef = useRef(null);
 
+  const [categories, setCategories] = useState([]);
+  const [loading, setLoading] = useState(true);
+  const [error, setError] = useState(null);
+
+  useEffect(() => {
+    async function fetchCategories() {
+      try {
+        const data = await getShopCategories();
+        setCategories(data);
+      } catch (err) {
+        console.error("Failed to fetch Sanity categories:", err);
+        setError("Unable to load products. Please try again later.");
+      } finally {
+        setLoading(false);
+      }
+    }
+
+    fetchCategories();
+  }, []);
+
   const activeCategory = useMemo(
     () =>
-      productCategories.find((c) => c.id === activeCategoryId) ||
-      productCategories[0],
-    [activeCategoryId]
+      categories.find((c) => c.id === activeCategoryId) ||
+      categories[0],
+    [categories, activeCategoryId]
   );
 
   const visibleItems = useMemo(
     () =>
-      activeCategory.items.map((item) => ({
+      (activeCategory?.items || []).map((item) => ({
         ...item,
         category: activeCategory.name,
         categoryId: activeCategory.id,
@@ -56,6 +77,28 @@ export default function ShopByCategory({
     onCategoryChange(categoryId);
     setMobileFilterOpen(false);
   };
+
+  if (loading) {
+    return (
+      <section className="bg-cream px-4 py-20 text-center">
+        <p className="text-forest font-semibold">
+          Loading products...
+        </p>
+      </section>
+    );
+  }
+
+  if (error) {
+    return (
+      <section className="bg-cream px-4 py-20 text-center">
+        <p className="text-forest font-semibold">{error}</p>
+      </section>
+    );
+  }
+
+  if (!activeCategory) {
+    return null;
+  }
 
   return (
     <section id="shop-by-category" className="scroll-mt-24">
@@ -126,7 +169,7 @@ export default function ShopByCategory({
                     mobileFilterOpen ? "translate-y-0" : "-translate-y-3"
                   }`}
                 >
-                  {productCategories.map((cat) => {
+                  {categories.map((cat) => {
                     const isActive = cat.id === activeCategory.id;
                     return (
                       <li key={cat.id} role="option" aria-selected={isActive}>
@@ -172,7 +215,7 @@ export default function ShopByCategory({
             </h3>
 
             <ul className="mt-4 flex flex-col gap-1.5">
-              {productCategories.map((cat) => {
+              {categories.map((cat) => {
                 const isActive = cat.id === activeCategory.id;
                 return (
                   <li key={cat.id}>
@@ -227,7 +270,7 @@ export default function ShopByCategory({
                     {/* Product Image */}
                     <div className="group relative overflow-hidden rounded-[1.125rem] bg-linen">
                       <img
-                        src={item.image}
+                        src={urlFor(item.image).width(600).height(450).fit("crop").url()}
                         alt={item.name}
                         loading="lazy"
                         className="aspect-[4/3] w-full object-cover transition-transform duration-300 group-hover:scale-105"
