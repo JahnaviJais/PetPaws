@@ -6,7 +6,7 @@ export default function BoardingHero() {
   return (
     <section className="overflow-x-clip px-2 pb-8 pt-2 sm:px-4 lg:pb-[3vw] xl:pt-4">
       <div className="mx-auto">
-        <div className="relative rounded-[2rem] bg-ochre pb-8 pt-24 md:rounded-[52px] md:pt-28 lg:flex lg:min-h-[34rem] lg:items-center lg:px-0 lg:pb-12 lg:pt-[7.5rem] xl:aspect-[1856/830] xl:min-h-0 xl:pt-[8.5rem]">
+        <div className="relative rounded-[2rem] bg-ochre pt-24 md:rounded-[52px] md:pt-28 lg:flex lg:min-h-[34rem] lg:items-center lg:px-0 lg:pb-12 lg:pt-[7.5rem] xl:aspect-[1856/830] xl:min-h-0 xl:pt-[8.5rem]">
           {/* Paw pattern, clipped to the card */}
           <div className="pointer-events-none absolute inset-0 overflow-hidden rounded-[inherit]">
             <img
@@ -18,8 +18,8 @@ export default function BoardingHero() {
 
           {/* Text */}
           <div className="relative z-20 flex flex-col items-start px-6 sm:px-12 lg:w-[54%] lg:p-0 lg:pl-[3.4%]">
-            <span className="mb-4 rounded-full bg-cream px-3 py-1 text-[8px] font-bold uppercase tracking-wide text-forest sm:px-3.5 sm:text-[10px] lg:mb-5 lg:text-[12px]">
-               Pet Boarding &amp; Care
+            <span className="mb-4 rounded-full bg-cream px-5 py-2 text-base font-bold uppercase lg:mb-5 lg:px-4 lg:py-1.5 lg:text-base">
+              Pet Boarding &amp; Care
             </span>
 
             <h1 className="mb-4 text-4xl font-extrabold leading-[1.08] sm:text-6xl lg:mb-5 lg:max-w-[11.5em] lg:text-[clamp(2.5rem,4.1vw,5rem)]">
@@ -27,7 +27,7 @@ export default function BoardingHero() {
               <span className="text-cream">Your Furry Friend.</span>
             </h1>
 
-            <p className="mb-6 max-w-[680px] text-lg lg:mb-7 lg:max-w-[36em] lg:text-[clamp(0.95rem,1.05vw,1.25rem)]">
+            <p className="mb-6 max-w-[680px] text-lg lg:mb-7 lg:max-w-[min(30em,33vw)] lg:text-[clamp(0.95rem,1.05vw,1.25rem)]">
               Going away doesn&rsquo;t mean your furry companion has to miss out
               on love, comfort, and care. Give your pet a safe and welcoming
               place to stay, with comfortable accommodation, fun activities,
@@ -41,15 +41,13 @@ export default function BoardingHero() {
             </Button>
           </div>
 
-          {/* Photo: stacked under the text on mobile, anchored right on desktop */}
-          <div className="relative z-10 mx-6 mt-8 aspect-[1.17] overflow-hidden rounded-[2rem] sm:mx-12 lg:absolute lg:bottom-[5%] lg:right-[1.8%] lg:m-0 lg:w-[42%] lg:rounded-[14%/16%]">
-            <img
-              src={boardingHero}
-              alt="A golden retriever resting on a cozy pet bed in a bright boarding room"
-              fetchPriority="high"
-              className="size-full object-cover"
-            />
-          </div>
+          {/* Cut-out photo: stacked under the text on mobile, anchored bottom-right on desktop (same as Home hero) */}
+          <img
+            src={boardingHero}
+            alt="A golden retriever resting on a cozy pet bed"
+            fetchPriority="high"
+            className="pointer-events-none relative z-10 mx-auto -mb-6 -mt-4 w-full max-w-[640px] lg:absolute lg:-bottom-[12%] lg:right-[1%] lg:m-0 lg:w-[62%] lg:max-w-none"
+          />
         </div>
       </div>
     </section>
