@@ -1,5 +1,5 @@
 import { useEffect, useMemo, useRef, useState } from "react";
-import { Check, ChevronDown, Heart, SlidersHorizontal } from "lucide-react";
+import { Check, ChevronDown, SlidersHorizontal } from "lucide-react";
 import SectionIntro from "../ui/SectionIntro";
 import { productCategories } from "../../data/productsData";
 
@@ -219,7 +219,6 @@ export default function ShopByCategory({
 
             <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 sm:gap-5 xl:grid-cols-3 lg:gap-6">
               {visibleItems.map((item) => {
-                const isLiked = favorites.has(item.id);
                 return (
                   <article
                     key={item.id}
@@ -236,7 +235,7 @@ export default function ShopByCategory({
                     </div>
 
                     {/* Card Footer */}
-                    <div className="flex flex-1 items-start justify-between gap-3 px-1 pb-1 pt-3.5 sm:px-1.5 sm:pt-4">
+                    <div className="flex flex-1 items-start px-1 pb-1 pt-3.5 sm:px-1.5 sm:pt-4">
                       <div className="min-w-0">
                         <h4 className="text-base font-extrabold leading-snug text-forest lg:text-lg">
                           {item.name}
@@ -246,21 +245,6 @@ export default function ShopByCategory({
                         </p>
                       </div>
 
-                      <button
-                        type="button"
-                        onClick={() => onToggleFavorite(item.id)}
-                        aria-label={
-                          isLiked
-                            ? `Remove ${item.name} from favorites`
-                            : `Save ${item.name} to favorites`
-                        }
-                        aria-pressed={isLiked}
-                        className="flex size-10 shrink-0 cursor-pointer items-center justify-center rounded-full bg-sand/70 text-ochre transition-colors hover:bg-ochre/25 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-forest sm:size-9"
-                      >
-                        <Heart
-                          className={`size-4 ${isLiked ? "fill-ochre text-ochre" : ""}`}
-                        />
-                      </button>
                     </div>
                   </article>
                 );
