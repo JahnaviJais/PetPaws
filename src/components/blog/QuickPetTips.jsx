@@ -24,9 +24,9 @@ export default function QuickPetTips() {
 
           <p className="mx-auto mt-4 max-w-[68ch] text-sm leading-relaxed text-forest/80 sm:text-base lg:text-fluid-lead">
             Sometimes, the smallest changes make the biggest difference in your
-            pet&rsquo;s life. From daily grooming habits to feeding routines and
-            keeping them active and comfortable, discover simple tips to help
-            you create a happier, healthier lifestyle for your furry companions.
+            pet&rsquo;s life. From maintaining healthy daily routines to keeping
+            them active, clean, and comfortable, discover simple pet-care tips
+            that can make every day a little better for your furry companion.
           </p>
 
           {/* 4 Category Tabs */}

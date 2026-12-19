@@ -6,7 +6,7 @@ export default function BlogClosingCTA() {
     <section className="bg-ochre px-4 py-14 text-center sm:px-8 md:py-16 lg:px-[min(5vw,96px)] lg:py-[min(4.8vw,88px)]">
       <div className="mx-auto flex max-w-[920px] flex-col items-center">
         <p className="text-xs font-bold uppercase tracking-[0.14em] text-forest/85 sm:text-sm">
-          A Little Knowledge. A Lot of Love.
+          A Little Knowledge, A Lot of Love
         </p>
 
         <h2 className="mt-3 text-balance text-3xl font-extrabold leading-[1.12] text-forest sm:text-4xl lg:mt-4 lg:text-fluid-h2">
@@ -21,7 +21,7 @@ export default function BlogClosingCTA() {
         <div className="mt-7 flex flex-wrap items-center justify-center gap-3 lg:mt-9 lg:gap-4">
           <Button href="#explore-articles" variant="dark" size="sm">
             Explore More Articles
-            <ArrowRight className="size-4 md:size-5" />
+            <ArrowRight className="size-4 max-[370px]:size-3" />
           </Button>
           <Button to="/contact" variant="light" size="sm">
             Contact Pet Paws

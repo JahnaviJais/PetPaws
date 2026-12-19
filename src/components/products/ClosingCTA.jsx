@@ -73,7 +73,7 @@ export default function ClosingCTA() {
         <div className="mt-7 lg:mt-9">
           <Button href="#shop-by-category" size="sm">
             Explore Our Collection
-            <ArrowRight className="size-4 md:size-5" />
+            <ArrowRight className="size-4 max-[370px]:size-3" />
           </Button>
         </div>
       </div>

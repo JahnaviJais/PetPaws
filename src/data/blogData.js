@@ -4,13 +4,18 @@ import playAreaImg from "../assets/AboutUs/play-area.png";
 import nutritionImg from "../assets/home/nutrition.jpg";
 import playtimeImg from "../assets/home/playtime.jpg";
 import petVisitImg from "../assets/home/pet-visit.jpg";
+import puppyKittenImg from "../assets/home/why-choose-us.jpg";
+import seniorCareImg from "../assets/OurServices/senior-care.png";
 
 export const blogCategories = [
   "All Categories",
   "Health & Wellness",
   "Nutrition & Diet",
   "Grooming & Hygiene",
-  "Play & Training",
+  "Training & Behaviour",
+  "Playtime & Lifestyle",
+  "Puppy & Kitten Care",
+  "Senior Pet Care",
 ];
 
 export const blogArticles = [
@@ -21,7 +26,7 @@ export const blogArticles = [
     title: "Signs Your Pet May Need a Checkup",
     author: "Sarah Miller",
     readTime: "4 min read",
-    image: playtimeImg,
+    image: consultationImg,
     cardImage: petVisitImg,
     excerpt:
       "Learn to recognize subtle changes in energy, appetite, and daily habits so you can schedule timely care for your furry friend.",
@@ -69,14 +74,32 @@ export const blogArticles = [
     ],
   },
   {
+    id: "positive-training-habits",
+    category: "Training & Behaviour",
+    date: "30 Nov 2025",
+    title: "Positive Training Habits That Build Trust",
+    author: "Sarah Miller",
+    readTime: "5 min read",
+    image: playAreaImg,
+    cardImage: playAreaImg,
+    excerpt:
+      "Use gentle rewards, clear cues, and short daily practice sessions to encourage calm behaviour and deepen your bond.",
+    content: [
+      "Positive reinforcement helps pets learn quickly while keeping them relaxed and eager to cooperate. Rewarding calm behaviour right as it happens makes it clear what you would like them to repeat.",
+      "Keep training sessions brief—five to ten minutes at a time—so your pet stays focused and enjoys the process. Ending on an easy win builds confidence for both of you.",
+      "Consistency across the whole household matters too. Agreeing on the same cues and boundaries helps avoid confusion around everyday habits like leash walking, greetings, and settling down.",
+      "If you notice sudden behaviour changes alongside lower energy or reduced appetite, check in with your veterinarian before assuming it is purely a training issue.",
+    ],
+  },
+  {
     id: "daily-playtime-matters",
-    category: "Play & Training",
-    date: "28 Nov 2025",
+    category: "Playtime & Lifestyle",
+    date: "26 Nov 2025",
     title: "Why Daily Playtime Keeps Pets Happy",
     author: "Sarah Miller",
     readTime: "3 min read",
-    image: playAreaImg,
-    cardImage: consultationImg,
+    image: playtimeImg,
+    cardImage: playtimeImg,
     excerpt:
       "Easy indoor and outdoor enrichment ideas to support healthy movement, curiosity, and joyful companionship.",
     content: [
@@ -84,6 +107,60 @@ export const blogArticles = [
       "For dogs, mixing brisk walks with sniff breaks, gentle fetch, or short recall games keeps minds engaged without over-exercising joints.",
       "Indoor cats thrive on short, energetic sessions with feather wands, puzzle feeders, and cozy climbing perches that mimic natural stalking and pouncing instincts.",
       "Even ten to fifteen minutes of focused, screen-free play each day strengthens trust and keeps your companion feeling loved.",
+    ],
+  },
+  {
+    id: "welcoming-puppy-or-kitten",
+    category: "Puppy & Kitten Care",
+    date: "21 Nov 2025",
+    title: "Welcoming a New Puppy or Kitten Home",
+    author: "Sarah Miller",
+    readTime: "6 min read",
+    image: puppyKittenImg,
+    cardImage: puppyKittenImg,
+    excerpt:
+      "A gentle starter checklist for setting up a safe space, early routines, and your little companion's first vet visit.",
+    content: [
+      "Bringing home a young puppy or kitten is an exciting milestone. Start by creating a quiet, cozy corner with soft bedding, fresh water, and safe chew or play toys so they have a secure place to settle in.",
+      "Young pets feel most comfortable with predictable rhythms. Gentle routines for meals, bathroom breaks, naps, and supervised play help build trust quickly during those first few weeks.",
+      "Pet-proof your living area by tucking away loose cables, small objects, toxic plants, and household cleaners before curious paws start exploring.",
+      "Schedule an early wellness visit with your veterinarian to review vaccination timelines, growth milestones, nutrition choices, and preventive care tailored to your new friend.",
+    ],
+  },
+  {
+    id: "keeping-senior-pets-comfortable",
+    category: "Senior Pet Care",
+    date: "15 Nov 2025",
+    title: "Keeping Senior Pets Comfortable & Happy",
+    author: "Sarah Miller",
+    readTime: "5 min read",
+    image: seniorCareImg,
+    cardImage: seniorCareImg,
+    excerpt:
+      "Thoughtful ways to support joints, nutrition, daily rest, and routine checkups during your pet's golden years.",
+    content: [
+      "As dogs and cats enter their senior years, small home adjustments can make everyday life much more comfortable. Supportive orthopedic beds, non-slip rugs, and easy-to-reach water bowls help take pressure off aging joints.",
+      "Regular, gentle movement remains important—try shorter, more frequent walks for dogs or low-impact interactive play for older cats so they stay active without overexertion.",
+      "Nutritional needs often shift with age too. Ask your veterinarian whether a senior-formulated diet, portion adjustment, or hydration boost would suit your companion best.",
+      "More frequent wellness checkups help catch age-related changes early, keeping your loyal friend feeling loved, relaxed, and comfortable.",
+    ],
+  },
+  {
+    id: "routine-wellness-visit-guide",
+    category: "Health & Wellness",
+    date: "08 Nov 2025",
+    title: "What to Expect at a Routine Wellness Visit",
+    author: "Sarah Miller",
+    readTime: "4 min read",
+    image: consultationImg,
+    cardImage: consultationImg,
+    excerpt:
+      "Make every veterinary appointment calmer and more productive with simple preparation tips for pet parents.",
+    content: [
+      "Routine wellness visits give your veterinarian a clear baseline of your pet's health—from weight and coat condition to teeth, ears, heart, and mobility.",
+      "Before arriving, jot down any small questions about diet, energy, sleep, or behaviour. Bringing previous vaccination or medical records is especially helpful for a first visit.",
+      "A familiar blanket or favorite small treat can make waiting rooms and exam tables feel far more reassuring for nervous companions.",
+      "Leaving with a clear preventive care plan helps you stay confident about vaccinations, parasite prevention, and daily wellness at home.",
     ],
   },
 ];
@@ -96,17 +173,17 @@ export const quickTipTabs = [
     eyebrow: "Health & Wellness",
     headline: "A Little Attention Goes a Long Way.",
     description:
-      "Stay proactive with understanding your pet's everyday needs and noticing changes in their well-being.",
+      "Good health starts with understanding your pet's everyday needs and noticing changes in their behaviour.",
     tips: [
       {
         title: "Schedule Regular Checkups",
         description:
-          "Keep up with routine veterinary visits to monitor your pet's overall health.",
+          "Keep up with veterinary wellness visits to monitor your pet's overall health.",
       },
       {
         title: "Notice Behaviour Changes",
         description:
-          "Pay attention to changes in appetite, energy, sleep patterns, or behaviour.",
+          "Pay attention to changes in appetite, energy, sleeping patterns, or behaviour.",
       },
       {
         title: "Stay Up to Date",
@@ -120,24 +197,24 @@ export const quickTipTabs = [
     number: "02",
     tabLabel: "Nutrition & Healthy Feeding",
     eyebrow: "Nutrition & Healthy Feeding",
-    headline: "Good Meals Fuel Happy Days.",
+    headline: "Good Food. Happy Tummies.",
     description:
-      "Thoughtful feeding habits support healthy growth, steady energy, and comfortable digestion at every age.",
+      "A balanced feeding routine helps support your pet's health, energy, and overall well-being.",
     tips: [
       {
-        title: "Measure Daily Portions",
+        title: "Choose Suitable Food",
         description:
-          "Follow feeding guides suited to your pet's age, weight, and activity level.",
+          "Select food appropriate for your pet's species, age, and individual nutritional needs.",
       },
       {
-        title: "Keep Fresh Water Nearby",
+        title: "Maintain Feeding Routines",
         description:
-          "Refresh water bowls daily and clean them regularly to encourage steady hydration.",
+          "Follow consistent meal timings and suitable portion sizes.",
       },
       {
-        title: "Transition Foods Gradually",
+        title: "Keep Fresh Water Available",
         description:
-          "Blend any new diet slowly over a week to avoid upsetting sensitive stomachs.",
+          "Make sure your pet always has access to clean drinking water.",
       },
     ],
   },
@@ -146,24 +223,24 @@ export const quickTipTabs = [
     number: "03",
     tabLabel: "Grooming & Hygiene",
     eyebrow: "Grooming & Hygiene",
-    headline: "Clean Coats, Comfortable Paws.",
+    headline: "Clean Paws. Healthy Coats. Happy Pets.",
     description:
-      "Simple weekly grooming routines keep skin healthy, prevent matting, and help pets feel fresh every day.",
+      "Regular grooming is about more than appearance. It helps maintain hygiene and everyday comfort.",
     tips: [
       {
-        title: "Brush Consistently",
+        title: "Brush Regularly",
         description:
-          "Remove loose fur and prevent tangles with a brush matched to your pet's coat.",
+          "Choose a brushing routine suitable for your pet's coat type to help prevent tangles.",
       },
       {
-        title: "Check Nails & Paws",
+        title: "Check Their Paws",
         description:
-          "Trim overgrown nails gently and wipe muddy paws after outdoor walks.",
+          "Look for dirt, irritation, or anything unusual between their paw pads.",
       },
       {
-        title: "Use Pet-Safe Cleansers",
+        title: "Maintain Hygiene",
         description:
-          "Stick to gentle shampoos and wipes formulated specifically for dogs and cats.",
+          "Keep up with appropriate bathing, nail care, and dental hygiene.",
       },
     ],
   },
@@ -172,24 +249,24 @@ export const quickTipTabs = [
     number: "04",
     tabLabel: "Exercise & Mental Stimulation",
     eyebrow: "Exercise & Mental Stimulation",
-    headline: "Active Paws, Calm Minds.",
+    headline: "More Playtime. More Happy Moments.",
     description:
-      "Daily movement and curious play help pets release energy, build confidence, and bond closely with you.",
+      "Physical activity and mental stimulation help keep pets engaged, active, and entertained.",
     tips: [
       {
-        title: "Create a Daily Walk Habit",
+        title: "Make Time for Play",
         description:
-          "Short, regular outings keep muscles strong and let dogs explore new scents.",
+          "Include enjoyable games and activities in your pet's daily routine.",
       },
       {
-        title: "Rotate Enrichment Toys",
+        title: "Try Interactive Toys",
         description:
-          "Swap puzzle toys and teaser wands weekly so playtime continues to feel exciting.",
+          "Use suitable puzzle toys and enrichment activities to encourage curiosity.",
       },
       {
-        title: "Practice Positive Training",
+        title: "Explore Together",
         description:
-          "Use brief, reward-based sessions to reinforce helpful habits and build trust.",
+          "Enjoy walks and outdoor activities appropriate for your pet's age and abilities.",
       },
     ],
   },
@@ -203,15 +280,15 @@ export const parentingReminders = [
   },
   {
     number: "02",
-    title: "Build Healthy Routines",
-    description:
-      "Maintain consistent feeding, grooming, and activity schedules.",
-  },
-  {
-    number: "03",
     title: "Keep Them Safe",
     description:
       "Create a comfortable environment free from common household hazards.",
+  },
+  {
+    number: "03",
+    title: "Build Healthy Routines",
+    description:
+      "Maintain consistent feeding, grooming, and activity schedules.",
   },
   {
     number: "04",

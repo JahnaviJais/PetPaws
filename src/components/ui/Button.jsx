@@ -1,15 +1,28 @@
 import { Link } from "react-router-dom";
 
 const base =
-  "inline-flex items-center justify-center whitespace-nowrap rounded-full bg-forest font-bold uppercase text-cream transition-opacity hover:opacity-90";
+  "inline-flex shrink-0 cursor-pointer items-center justify-center whitespace-nowrap rounded-full font-bold uppercase transition-colors";
 
-const sizes = {
-  sm: "px-6 py-2 text-sm md:px-7 md:py-2.5 md:text-lg",
-  md: "px-8 py-3 text-lg md:px-10 md:text-2xl",
+const variants = {
+  dark: "bg-forest text-cream hover:bg-forest/90",
+  light: "bg-cream text-forest hover:bg-sand",
 };
 
-export default function Button({ to, href, size = "md", children, className = "", ...props }) {
-  const classes = `${base} ${sizes[size]} ${className}`;
+const sizes = {
+  sm: "gap-1 px-5 py-3 text-xs max-[370px]:gap-1 max-[370px]:px-3 max-[370px]:py-2 max-[370px]:text-[9px] sm:gap-2 sm:px-6 sm:text-sm",
+  md: "gap-2 px-8 py-3 text-lg md:px-10 md:text-2xl",
+};
+
+export default function Button({
+  to,
+  href,
+  size = "md",
+  variant = "dark",
+  children,
+  className = "",
+  ...props
+}) {
+  const classes = `${base} ${variants[variant]} ${sizes[size]} ${className}`;
 
   if (to) {
     return (

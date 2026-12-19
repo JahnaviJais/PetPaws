@@ -20,10 +20,9 @@ export default function FreshReads({ onSelectArticle }) {
 
           <p className="mt-4 max-w-[78ch] text-sm leading-relaxed text-forest/80 sm:text-base lg:text-fluid-lead">
             There&rsquo;s always something new to discover when it comes to
-            caring for your furry companion. Explore our latest articles filled
-            with helpful advice, simple insights, and practical tips to make
-            everyday life with your pet even happier and a little more
-            rewarding.
+            caring for your furry companions. Explore our latest articles filled
+            with practical advice, helpful insights, and simple tips to make
+            everyday pet parenting a little easier and a lot more enjoyable.
           </p>
         </div>
 

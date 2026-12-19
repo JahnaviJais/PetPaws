@@ -7,17 +7,20 @@ const journalHighlights = [
   {
     icon: PawPrint,
     label: "Care Tips for Every Paw",
-    filled: true,
+    circleClass: "bg-sand text-forest",
+    iconClass: "size-4 fill-forest",
   },
   {
     icon: BookOpen,
     label: "Helpful & Easy-to-Read Guides",
-    filled: false,
+    circleClass: "bg-sand text-forest",
+    iconClass: "size-4",
   },
   {
     icon: Heart,
     label: "Made for Loving Pet Parents",
-    filled: false,
+    circleClass: "border border-forest/35 text-forest",
+    iconClass: "size-4",
   },
 ];
 
@@ -36,17 +39,17 @@ export default function BlogHero() {
           </div>
 
           {/* Left Copy */}
-          <div className="relative z-20 flex flex-col items-start px-6 pb-4 sm:px-12 lg:w-[56%] lg:p-0 lg:pl-[3.6%]">
-            <span className="mb-4 rounded-full bg-cream px-3 py-1 text-[11px] font-bold uppercase tracking-wide text-forest sm:px-3.5 sm:text-xs lg:mb-5 lg:text-sm">
+          <div className="relative z-20 flex flex-col items-start px-6 pb-4 pt-4 sm:px-12 lg:w-[54%] lg:p-0 lg:pb-8 lg:pl-[3.8%] lg:pt-6">
+            <span className="mb-4 rounded-full bg-cream px-3 py-1 text-[10px] font-bold uppercase tracking-wide text-forest sm:px-3.5 sm:text-xs lg:mb-4 lg:text-xs">
               The Pet Paws Journal
             </span>
 
-            <h1 className="mb-4 max-w-[13em] text-balance text-4xl font-extrabold leading-[1.08] text-forest sm:text-5xl md:text-6xl lg:mb-5 lg:text-[clamp(2.5rem,4.1vw,5rem)]">
+            <h1 className="mb-4 max-w-[13em] text-balance text-4xl font-extrabold leading-[1.08] text-forest sm:text-5xl md:text-6xl lg:mb-4 lg:text-[clamp(2.5rem,3.9vw,4.75rem)]">
               A Little Knowledge for a Lifetime of{" "}
               <span className="text-cream">Happy Paws.</span>
             </h1>
 
-            <p className="mb-6 max-w-[660px] text-base leading-relaxed text-forest/90 sm:text-lg lg:mb-8 lg:max-w-[36em] lg:text-[clamp(0.95rem,1.05vw,1.25rem)]">
+            <p className="mb-6 max-w-[600px] text-base leading-relaxed text-forest/90 sm:text-lg lg:mb-6 lg:max-w-[34em] lg:text-[clamp(0.95rem,1.02vw,1.2rem)]">
               Every pet has a story, and every pet parent has something new to
               learn. Explore our collection of helpful articles, expert advice,
               and practical tips on pet health, nutrition, grooming, training,
@@ -55,11 +58,11 @@ export default function BlogHero() {
               life.
             </p>
 
-            {/* Dual CTAs matching design */}
+            {/* Dual CTAs matching Services hero button sizing */}
             <div className="flex flex-wrap items-center gap-3 lg:gap-4">
               <Button href="#explore-articles" variant="light" size="sm">
                 Explore Articles
-                <ArrowRight className="size-4 md:size-5" />
+                <ArrowRight className="size-4 max-[370px]:size-3" />
               </Button>
               <Button href="#quick-pet-tips" variant="dark" size="sm">
                 Discover Pet Care Tips
@@ -67,42 +70,40 @@ export default function BlogHero() {
             </div>
 
             {/* 3 Inline Trust Highlights */}
-            <ul className="mt-7 flex flex-col gap-3 sm:mt-8 sm:flex-row sm:items-center sm:gap-0 lg:mt-10">
-              {journalHighlights.map(({ icon: Icon, label, filled }, idx) => (
-                <li
-                  key={label}
-                  className={`flex items-center gap-2.5 sm:pr-5 lg:pr-6 ${
-                    idx > 0
-                      ? "sm:border-l sm:border-cream/40 sm:pl-5 lg:pl-6"
-                      : ""
-                  }`}
-                >
-                  <span
-                    className={`flex size-9 shrink-0 items-center justify-center rounded-full ${
-                      filled
-                        ? "bg-cream text-forest"
-                        : "border border-forest/35 text-forest"
+            <ul className="mt-8 flex flex-col gap-3 sm:mt-9 sm:flex-row sm:items-center sm:gap-0 lg:mt-6">
+              {journalHighlights.map(
+                ({ icon: Icon, label, circleClass, iconClass }, idx) => (
+                  <li
+                    key={label}
+                    className={`flex items-center gap-2.5 sm:pr-4 lg:pr-5 ${
+                      idx > 0
+                        ? "sm:border-l sm:border-cream/45 sm:pl-4 lg:pl-5"
+                        : ""
                     }`}
                   >
-                    <Icon className="size-4" aria-hidden="true" />
-                  </span>
-                  <span className="max-w-[15ch] text-xs font-bold leading-snug text-forest sm:text-sm">
-                    {label}
-                  </span>
-                </li>
-              ))}
+                    <span
+                      className={`flex size-9 shrink-0 items-center justify-center rounded-full lg:size-10 ${circleClass}`}
+                    >
+                      <Icon className={iconClass} aria-hidden="true" />
+                    </span>
+                    <span className="max-w-[14ch] text-xs font-bold leading-snug text-forest sm:text-sm">
+                      {label}
+                    </span>
+                  </li>
+                )
+              )}
             </ul>
           </div>
 
           {/* Right Cream Circle + Cat Image */}
-          <div className="relative z-10 mx-auto mt-6 flex aspect-[1.25/1] w-[92%] max-w-[460px] items-end justify-center lg:absolute lg:bottom-0 lg:right-[2.5%] lg:m-0 lg:h-[78%] lg:w-[44%] lg:max-w-none">
-            {/* Soft Cream Circle */}
-            <div className="absolute right-[6%] top-[4%] aspect-square h-[88%] rounded-full bg-linen" />
+          <div className="relative z-10 mx-auto mt-6 flex aspect-[1.25/1] w-[92%] max-w-[460px] items-end justify-center lg:absolute lg:bottom-0 lg:right-[2%] lg:m-0 lg:h-[78%] lg:w-[44%] lg:max-w-[820px]">
+            {/* Soft Cream Circle framed cleanly behind the cat */}
+            <div className="absolute right-[4%] top-[6%] aspect-square h-[86%] rounded-full bg-linen lg:right-[3%] lg:top-[2%] lg:h-[88%]" />
             <img
               src={visionCat}
               alt="A curious fluffy tabby cat resting and looking up"
               fetchPriority="high"
-              className="pointer-events-none relative z-10 h-auto w-[92%] max-w-none -translate-x-[3%] object-contain object-bottom lg:h-[82%] lg:w-auto lg:max-w-full lg:-translate-x-[6%]"
+              className="pointer-events-none relative z-10 h-auto w-[92%] max-w-none -translate-x-[3%] object-contain object-bottom lg:h-[84%] lg:w-auto lg:max-w-full lg:-translate-x-[6%]"
             />
           </div>
         </div>

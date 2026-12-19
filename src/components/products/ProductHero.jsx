@@ -49,7 +49,8 @@ export default function ProductsHero() {
             </span>
 
             <h1 className="mb-4 max-w-[12em] text-4xl font-extrabold leading-[1.06] text-forest sm:text-5xl md:text-6xl lg:mb-5 lg:text-[clamp(2.5rem,4vw,4.75rem)]">
-              Everything Your Pet Needs, All in One Place.
+              Everything Your Pet Needs,
+              <span className=" text-cream"> All in One Place.</span>
             </h1>
 
             <p className="mb-6 max-w-[600px] text-sm leading-relaxed text-forest/90 sm:text-base lg:mb-8 lg:max-w-[38em] lg:text-[clamp(0.95rem,1.02vw,1.2rem)]">
@@ -64,11 +65,11 @@ export default function ProductsHero() {
             <div className="flex flex-wrap items-center gap-3 lg:gap-4">
               <Button href="#shop-by-category" size="sm">
                 Explore Products
-                <ArrowRight className="size-4 md:size-5" />
+                <ArrowRight className="size-4 max-[370px]:size-3" />
               </Button>
               <Button href="#popular-picks" variant="light" size="sm">
                 Browse Categories
-                <ArrowRight className="size-4 md:size-5" />
+                <ArrowRight className="size-4 max-[370px]:size-3" />
               </Button>
             </div>
           </div>

@@ -65,7 +65,7 @@ export default function BlogExploreArticles({ onSelectArticle }) {
         {/* Section Header */}
         <div className="max-w-[1100px]">
           <p className="text-xs font-bold uppercase tracking-[0.14em] text-ochre sm:text-sm lg:text-fluid-eyebrow">
-            Browse by Category
+            Explore by Category
           </p>
 
           <h2 className="mt-2.5 text-3xl font-extrabold leading-[1.12] text-forest sm:text-4xl lg:mt-3 lg:text-fluid-h2">
@@ -73,10 +73,11 @@ export default function BlogExploreArticles({ onSelectArticle }) {
           </h2>
 
           <p className="mt-4 max-w-[78ch] text-sm leading-relaxed text-forest/80 sm:text-base lg:text-fluid-lead">
-            From nutrition and health to grooming and training, explore articles
-            tailored to your pet&rsquo;s unique needs. Whether you&rsquo;re
-            looking for everyday tips or in-depth guides, discover practical
-            information to support your furry friend at every stage of life.
+            Every pet has different needs, and there&rsquo;s always something
+            new to learn about caring for them. Whether you&rsquo;re looking for
+            health advice, grooming inspiration, nutrition guidance, or everyday
+            pet parenting tips, explore our categories to find helpful
+            information for every little paw.
           </p>
 
           <h3 className="mt-6 text-lg font-extrabold text-forest sm:text-xl lg:mt-7 lg:text-fluid-card">
@@ -112,7 +113,7 @@ export default function BlogExploreArticles({ onSelectArticle }) {
                 id="blog-category-menu"
                 role="listbox"
                 aria-label="Filter articles by category"
-                className="absolute left-0 top-full z-30 mt-2 w-full min-w-[220px] rounded-2xl border border-forest/15 bg-forest p-2 text-cream shadow-xl"
+                className="absolute left-0 top-full z-30 mt-2 max-h-80 w-full min-w-[240px] overflow-y-auto rounded-2xl border border-forest/15 bg-forest p-2 text-cream shadow-xl"
               >
                 {blogCategories.map((cat) => {
                   const isActive = selectedCategory === cat;
@@ -235,7 +236,7 @@ export default function BlogExploreArticles({ onSelectArticle }) {
                     onClick={() => onSelectArticle(article)}
                     className="mt-5 inline-flex w-fit cursor-pointer items-center gap-2 border-b border-ochre/70 pb-1 text-sm font-bold text-ochre transition-colors hover:border-cream hover:text-cream focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ochre"
                   >
-                    <span>Read Full Story</span>
+                    <span>Read Full Blog</span>
                     <ArrowRight className="size-4" aria-hidden="true" />
                   </button>
                 </div>
