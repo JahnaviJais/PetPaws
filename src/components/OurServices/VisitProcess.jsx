@@ -43,7 +43,7 @@ const steps = [
 
 export default function VisitProcess() {
   return (
-    <section className="bg-cream px-4 py-10 sm:px-6 sm:py-12 lg:px-[5%] lg:py-[4vw]">
+    <section className="bg-cream px-4 pt-10 sm:px-6 sm:pt-12 lg:px-[5%] lg:pt-[4vw] pb-2 md:pb-4">
 
       {/* Section Introduction */}
       <SectionIntro
