@@ -1,4 +1,4 @@
-import beagleKitten from "../../assets/grooming/grooming_matter.png";
+import groomingPets from "../../assets/grooming/grooming_pets.jpg";
 
 const groomingBenefits = [
   {
@@ -56,12 +56,14 @@ export default function WhyGroomingMatters() {
         </div>
 
         {/* Full-Bleed Bottom Dog & Cat Photo Band */}
-        <div className="w-full overflow-hidden bg-[#EEF0F2]">
+        <div className="relative w-full overflow-hidden bg-[#F7F6F1]">
+          <div className="pointer-events-none absolute inset-x-0 top-0 z-10 h-10 bg-gradient-to-b from-[#F7F6F1] to-transparent" />
           <img
-            src={beagleKitten}
-            alt="A clean, happy dog and cat relaxing together"
+            src={groomingPets}
+            alt="A freshly groomed golden retriever puppy and silver tabby cat resting side by side"
             loading="lazy"
-            className="block h-full w-full object-cover object-bottom"
+            referrerPolicy="no-referrer"
+            className="block aspect-[16/9] w-full object-cover object-center"
           />
         </div>
       </div>
