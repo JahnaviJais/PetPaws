@@ -2,7 +2,7 @@
 import { useEffect, useState } from "react";
 import { NavLink } from "react-router-dom";
 import { Menu, X } from "lucide-react";
-import logo from "../assets/logo.png";
+import logo from "../assets/logo-full.png";
 
 const links = [
   { label: "Home", to: "/" },
@@ -40,18 +40,16 @@ export default function Navbar() {
   return (
     // h-0: the header takes no space, so it can never push or pull the page content
     <header className="sticky top-0 z-50 h-0 xl:-top-4">
-      <nav className="absolute inset-x-0 top-4 mx-auto max-w-[1920px] px-6 sm:px-12 xl:top-8 xl:px-12 2xl:px-24">
+      <nav className="absolute inset-x-0 top-4 mx-auto max-w-[2000px] px-6 sm:px-10 xl:top-8 xl:px-12 2xl:px-15">
         <div className="relative z-10 flex h-16 items-center justify-between gap-4 rounded-full bg-cream px-6 shadow-[0_16px_6px_rgba(0,0,0,0.03)] xl:h-[4.5rem] xl:gap-6 xl:px-8">
           {/* Logo */}
-          <NavLink to="/" className="flex shrink-0 items-center gap-2">
-            <img src={logo} alt="" className="h-6 w-auto shrink-0" />
-            <span className="whitespace-nowrap text-xl font-bold 2xl:text-2xl">
-              Pet Paws
-            </span>
+          {/* Logo (icon + wordmark in one image) */}
+          <NavLink to="/" className="flex shrink-0 items-center">
+            <img src={logo} alt="Pet Paws" className="h-9 2xl:h-9 w-auto" />
           </NavLink>
 
           {/* Desktop links */}
-          <ul className="hidden min-w-0 flex-1 items-center justify-end gap-1 text-base xl:flex 2xl:gap-3 2xl:text-xl">
+          <ul className="hidden min-w-0 flex-1 items-center justify-end gap-1 text-base xl:flex 2xl:gap-1 2xl:text-xl">
             {links.map(({ label, to }) => (
               <li key={to}>
                 <NavLink to={to} end={to === "/"} className={linkClass}>
