@@ -4,7 +4,7 @@ export default function ServiceFeatureTags({ features = [] }) {
             {features.map((feature) => (
                 <span
                 key={feature}
-                className="rounded-md bg-sand/80 px-3 py-2 text-[11px] font-bold leading-tight text-forest sm:text-xs lg:text-sm"
+                className="w-fit rounded-md bg-sand/80 px-3 py-2 text-[11px] font-bold leading-tight text-forest sm:text-xs md:px-2 md:py-2 md:text-[10px] lg:px-3 lg:py-2 lg:text-sm"
                 >
                 {feature}
                 </span>

@@ -3,9 +3,8 @@ import { ArrowRight } from "lucide-react";
 // Placeholder location (Chowk, Lucknow): replace with the clinic's real address later
 const LOCATION = "Chowk, Lucknow, Uttar Pradesh, India";
 
-const EMBED_URL = `https://www.google.com/maps?q=${encodeURIComponent(
-  LOCATION,
-)}&z=15&output=embed`;
+const EMBED_URL =
+  "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d14236.997053406416!2d80.89359228210215!3d26.863820569000477!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x399bfde3dece3703%3A0x7af6def134fcf394!2sChowk%2C%20Lucknow%2C%20Uttar%20Pradesh%20226003!5e0!3m2!1sen!2sin!4v1797703792590!5m2!1sen!2sin";
 
 const DIRECTIONS_URL = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(
   LOCATION,
@@ -45,14 +44,14 @@ export default function FindUs() {
         </div>
 
         {/* Live Google Map */}
-        <div className="relative mt-8 h-72 w-full overflow-hidden rounded-[2rem] bg-sand sm:h-96 md:mt-10 md:rounded-[40px] lg:mt-[min(3vw,57px)] lg:h-[min(27vw,520px)]">
+        <div className="relative mt-8 h-72 w-full overflow-hidden rounded-[2rem] sm:h-96 md:mt-10 md:rounded-[40px] lg:mt-[min(3vw,57px)] lg:h-[min(27vw,520px)]">
           <iframe
             title="Pet Paws Location"
             src={EMBED_URL}
-            className="absolute left-0 top-0 h-full w-full border-0"
-            referrerPolicy="no-referrer-when-downgrade"
+            className="absolute inset-0 h-full w-full border-0"
             allowFullScreen
             loading="lazy"
+            referrerPolicy="strict-origin-when-cross-origin"
           />
         </div>
       </div>

@@ -54,14 +54,14 @@ export default function FAQ({ faqs = defaultFaqs }) {
             const panelId = `faq-panel-${i}`;
 
             return (
-              <div key={question} className="rounded-lg border border-line bg-white lg:rounded-[min(0.83vw,16px)]">
+              <div key={question} className="rounded-lg border border-line bg-white lg:rounded-[min(0.83vw,16px)] cursor-pointer">
                 <h3>
                   <button
                     type="button"
                     onClick={() => toggle(i)}
                     aria-expanded={isOpen}
                     aria-controls={panelId}
-                    className={`flex w-full items-start justify-between rounded-[inherit] gap-4 px-5 pt-5 text-left md:px-9 lg:px-[min(1.9vw,36px)] lg:pt-[min(1.1vw,21px)] ${
+                    className={`cursor-pointer flex w-full items-start justify-between rounded-[inherit] gap-4 px-5 pt-5 text-left md:px-9 lg:px-[min(1.9vw,36px)] lg:pt-[min(1.1vw,21px)] ${
                       isOpen ? "pb-2" : "pb-5"
                     }`}
                   >

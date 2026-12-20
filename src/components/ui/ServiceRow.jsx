@@ -17,7 +17,7 @@ export default function ServiceRow({
 
                 {/* Image */}
                 <div
-                    className={`overflow-hidden rounded-2xl sm:rounded-[24px] ${
+                    className={`h-[240px] overflow-hidden rounded-2xl sm:h-[300px] sm:rounded-[24px] md:h-[380px] lg:h-auto ${
                         reverse ? "md:order-2" : "md:order-1"
                     }`}
                 >
@@ -25,7 +25,7 @@ export default function ServiceRow({
                         src={image}
                         alt={imageAlt}
                         loading="lazy"
-                        className="aspect-[4/3] w-full object-cover transition-transform duration-500 hover:scale-105 sm:aspect-[1.5/1] md:aspect-[1.35/1] lg:aspect-[1.5/1]"
+                        className="h-full w-full object-cover transition-transform duration-500 hover:scale-105 lg:aspect-[1.5/1]"
                     />
                 </div>
 

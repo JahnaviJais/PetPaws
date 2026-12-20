@@ -1,3 +1,5 @@
+import { ArrowRight, PawPrint } from "lucide-react";
+import Button from "../ui/Button";
 import SectionIntro from "../ui/SectionIntro";
 import groomingAreaImg from "../../assets/grooming/grooming-area.png";
 
@@ -81,15 +83,36 @@ export default function GroomingApproach() {
         </div>
 
         {/* Full-Width Closing Statement Bar in Warm Sand */}
-        <div className="mt-10 rounded-2xl bg-sand px-6 py-5 sm:px-8 sm:py-6 lg:mt-12 lg:rounded-[1.5rem] lg:px-10 lg:py-7">
-          <h3 className="text-lg font-extrabold leading-snug text-forest sm:text-xl lg:text-fluid-card">
-            Because Happy Grooming Starts with Feeling Safe.
-          </h3>
-          <p className="mt-1.5 text-sm leading-relaxed text-forest/80 sm:text-base lg:text-fluid-small">
-            Your pet&rsquo;s comfort will always be at the heart of everything
-            we do. We want every little paw to leave feeling fresh, relaxed, and
-            loved.
-          </p>
+        <div className="mt-10 flex flex-col gap-5 rounded-2xl bg-sand px-6 py-5 sm:px-8 sm:py-6 md:flex-row md:items-center md:justify-between md:gap-8 lg:mt-12 lg:rounded-[1.5rem] lg:px-10 lg:py-7">
+          <div className="flex items-start gap-4 sm:items-center sm:gap-6">
+            <div className="flex shrink-0 items-center justify-center pt-0.5 sm:border-r sm:border-tan/70 sm:py-2 sm:pr-6">
+              <PawPrint
+                className="size-8 text-forest sm:size-10"
+                strokeWidth={1.75}
+                aria-hidden="true"
+              />
+            </div>
+
+            <div className="min-w-0">
+              <h3 className="text-lg font-extrabold leading-snug text-forest sm:text-xl lg:text-fluid-card">
+                Because Happy Grooming Starts with Feeling Safe.
+              </h3>
+              <p className="mt-1.5 max-w-[60ch] text-sm leading-relaxed text-forest/80 sm:text-base lg:text-fluid-small">
+                Your pet&rsquo;s comfort will always be at the heart of
+                everything we do. We want every little paw to leave feeling
+                fresh, relaxed, and loved.
+              </p>
+            </div>
+          </div>
+
+          <Button
+            to="/contact"
+            size="sm"
+            className="w-fit shrink-0 self-start md:self-center"
+          >
+            Experience Our Grooming Care
+            <ArrowRight className="size-4 max-[370px]:size-3" />
+          </Button>
         </div>
       </div>
     </section>

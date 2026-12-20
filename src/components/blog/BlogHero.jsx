@@ -19,7 +19,7 @@ const journalHighlights = [
   {
     icon: Heart,
     label: "Made for Loving Pet Parents",
-    circleClass: "border border-forest/35 text-forest",
+    circleClass: "bg-sand text-forest",
     iconClass: "size-4",
   },
 ];
@@ -39,7 +39,7 @@ export default function BlogHero() {
           </div>
 
           {/* Left Copy */}
-          <div className="relative z-20 flex flex-col items-start px-6 pb-4 pt-4 sm:px-12 lg:w-[54%] lg:p-0 lg:pb-8 lg:pl-[3.8%] lg:pt-6">
+          <div className="relative z-20 flex flex-col items-start px-6 pb-4 pt-4 sm:px-12 lg:w-[53%] lg:p-0 lg:pb-8 lg:pl-[3.8%] lg:pr-6 lg:pt-6 xl:w-[54%] xl:pr-0">
             <span className="mb-4 rounded-full bg-cream px-3 py-1 text-[10px] font-bold uppercase tracking-wide text-forest sm:px-3.5 sm:text-xs lg:mb-4 lg:text-xs">
               The Pet Paws Journal
             </span>
@@ -69,24 +69,24 @@ export default function BlogHero() {
               </Button>
             </div>
 
-            {/* 3 Inline Trust Highlights */}
-            <ul className="mt-8 flex flex-col gap-3 sm:mt-9 sm:flex-row sm:items-center sm:gap-0 lg:mt-6">
+            {/* 3 Inline Trust Highlights (desktop: inside left column) */}
+            <ul className="mt-6 hidden items-center lg:flex">
               {journalHighlights.map(
                 ({ icon: Icon, label, circleClass, iconClass }, idx) => (
                   <li
                     key={label}
-                    className={`flex items-center gap-2.5 sm:pr-4 lg:pr-5 ${
+                    className={`flex items-center gap-2 pr-3 xl:gap-2.5 xl:pr-5 ${
                       idx > 0
-                        ? "sm:border-l sm:border-cream/45 sm:pl-4 lg:pl-5"
+                        ? "border-l border-cream/45 pl-3 xl:pl-5"
                         : ""
                     }`}
                   >
                     <span
-                      className={`flex size-9 shrink-0 items-center justify-center rounded-full lg:size-10 ${circleClass}`}
+                      className={`flex size-8 shrink-0 items-center justify-center rounded-full xl:size-10 ${circleClass}`}
                     >
                       <Icon className={iconClass} aria-hidden="true" />
                     </span>
-                    <span className="max-w-[14ch] text-xs font-bold leading-snug text-forest sm:text-sm">
+                    <span className="max-w-[13ch] text-xs font-bold leading-snug text-forest xl:max-w-[14ch] xl:text-sm">
                       {label}
                     </span>
                   </li>
@@ -96,16 +96,39 @@ export default function BlogHero() {
           </div>
 
           {/* Right Cream Circle + Cat Image */}
-          <div className="relative z-10 mx-auto mt-6 flex aspect-[1.25/1] w-[92%] max-w-[460px] items-end justify-center lg:absolute lg:bottom-0 lg:right-[2%] lg:m-0 lg:h-[78%] lg:w-[44%] lg:max-w-[820px]">
+          <div className="relative z-10 mx-auto mt-6 flex aspect-[1.25/1] w-[92%] max-w-[460px] items-end justify-center lg:absolute lg:bottom-[12%] lg:right-[1%] lg:m-0 lg:aspect-auto lg:h-[78%] lg:w-[42%] lg:max-w-[820px] xl:bottom-0 xl:right-[2%] xl:w-[44%]">
             {/* Soft Cream Circle framed cleanly behind the cat */}
-            <div className="absolute right-[4%] top-[6%] aspect-square h-[86%] rounded-full bg-linen lg:right-[3%] lg:top-[2%] lg:h-[88%]" />
+            <div className="absolute right-[4%] top-[6%] aspect-square h-[86%] rounded-full bg-linen lg:bottom-[5%] lg:right-[4%] lg:top-auto lg:h-auto lg:w-[82%] xl:bottom-auto xl:right-[3%] xl:top-[2%] xl:h-[88%] xl:w-auto" />
             <img
               src={visionCat}
               alt="A curious fluffy tabby cat resting and looking up"
               fetchPriority="high"
-              className="pointer-events-none relative z-10 h-auto w-[92%] max-w-none -translate-x-[3%] object-contain object-bottom lg:h-[84%] lg:w-auto lg:max-w-full lg:-translate-x-[6%]"
+              className="pointer-events-none relative z-10 h-auto w-[92%] max-w-none -translate-x-[3%] object-contain object-bottom lg:h-auto lg:w-[96%] lg:max-w-full lg:-translate-x-[2%] xl:h-[84%] xl:w-auto xl:-translate-x-[6%]"
             />
           </div>
+
+          {/* 3 Trust Highlights (mobile/tablet: single horizontal row below the cat) */}
+          <ul className="relative z-20 grid grid-cols-3 border-t border-cream/35 px-3 pb-6 pt-5 sm:px-8 sm:pb-7 lg:hidden">
+            {journalHighlights.map(
+              ({ icon: Icon, label, circleClass, iconClass }, idx) => (
+                <li
+                  key={label}
+                  className={`flex flex-col items-center gap-1.5 px-2 text-center sm:flex-row sm:justify-center sm:gap-2.5 sm:px-3 sm:text-left ${
+                    idx > 0 ? "border-l border-cream/45" : ""
+                  }`}
+                >
+                  <span
+                    className={`flex size-8 shrink-0 items-center justify-center rounded-full sm:size-9 ${circleClass}`}
+                  >
+                    <Icon className={iconClass} aria-hidden="true" />
+                  </span>
+                  <span className="max-w-[14ch] text-[10px] font-bold leading-tight text-forest sm:text-xs sm:leading-snug">
+                    {label}
+                  </span>
+                </li>
+              )
+            )}
+          </ul>
         </div>
       </div>
     </section>
